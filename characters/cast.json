@@ -315,5 +315,32 @@
    "gloveTrim": "#ffffff",
    "number": "1"
   }
+ },
+ "jax": {
+  "skin": "#a9683f",
+  "hair": "curly",
+  "hairColor": "#2a1830",
+  "browColor": "#2a1830",
+  "eye": "#3f7d6a",
+  "headphones": "#ff5b3a",
+  "height": 1.0,
+  "bulk": 1.02,
+  "kit": {
+   "shirt": "#138d86",
+   "yoke": "#138d86",
+   "hem": "#f6efe2",
+   "collar": "#ff5b3a",
+   "trim": "#f6efe2",
+   "sleeve": "#f6efe2",
+   "longSleeve": true,
+   "cuff": "#138d86",
+   "shorts": "#2b2d55",
+   "pants": "#2b2d55",
+   "boots": "#ff5b3a",
+   "sole": "#f6efe2",
+   "front": "PL",
+   "numColor": "#f6efe2",
+   "long": true
+  }
  }
 }

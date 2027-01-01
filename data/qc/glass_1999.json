@@ -1,5 +1,5 @@
 {
- "video_sha256": "e355f9981c66af9a6fce30c9a662ce0165ef89a0ae368c3cc5ffea63bfcf0963",
+ "video_sha256": "2d6addfa05931feed1a4fbeb210e320134760cdfebff425cc39a4de0e2217eae",
  "gates": [
   {
    "gate": "resolution",
@@ -19,30 +19,30 @@
   {
    "gate": "duration",
    "pass": true,
-   "observed": 41.8
+   "observed": 40.57
   },
   {
    "gate": "no_missing_frames",
    "pass": true,
-   "observed": "1254 decoded, 1254 expected"
+   "observed": "1217 decoded, 1217 expected"
   },
   {
    "gate": "file_size",
    "pass": true,
-   "observed": "48.4 MB"
+   "observed": "46.8 MB"
   },
   {
    "gate": "no_frozen_shots",
    "pass": true,
-   "observed": "lowest shot motion 2.82"
+   "observed": "lowest shot motion 2.87"
   },
   {
    "gate": "planted_feet",
    "pass": true,
    "observed": {
-    "planted_samples": 527,
+    "planted_samples": 517,
     "median_slip_ratio": 0.05,
-    "p90_slip_ratio": 0.392,
+    "p90_slip_ratio": 0.494,
     "max_knee_bend_deg": 142.8
    }
   },
@@ -50,43 +50,43 @@
    "gate": "loudness",
    "pass": true,
    "observed": {
-    "lufs": -13.9,
-    "lra": 2.0,
-    "true_peak": -1.4
+    "lufs": -14.1,
+    "lra": 2.4,
+    "true_peak": -1.5
    }
   },
   {
    "gate": "no_clipping",
    "pass": true,
-   "observed": -1.4
+   "observed": -1.5
   },
   {
    "gate": "narration_intelligible",
    "pass": true,
-   "observed": 1.0
+   "observed": 0.991
   },
   {
    "gate": "mix_intelligible",
    "pass": true,
-   "observed": 0.987
+   "observed": 0.991
   },
   {
    "gate": "voice_above_background",
    "pass": true,
    "observed": {
     "per_line_db": [
-     12.8,
-     19.4,
-     17.6,
-     18.6,
-     14.1,
-     15.8,
-     11.4,
-     10.1,
-     8.1,
-     9.2,
-     15.8,
-     19.3
+     15.2,
+     21.2,
+     20.5,
+     20.2,
+     15.7,
+     19.2,
+     11.2,
+     10.0,
+     8.8,
+     9.3,
+     18.0,
+     21.2
     ]
    }
   },
@@ -94,16 +94,16 @@
    "gate": "lip_sync",
    "pass": true,
    "observed": {
-    "host_frames": 194,
-    "best_correlation": 0.7,
+    "host_frames": 191,
+    "best_correlation": 0.75,
     "best_lag_ms": 0,
-    "correlation_at_zero": 0.7
+    "correlation_at_zero": 0.75
    }
   },
   {
    "gate": "visual_pace",
    "pass": true,
-   "observed": "26 shots, mean 1.61s, longest 4.0s"
+   "observed": "26 shots, mean 1.56s, longest 3.87s"
   },
   {
    "gate": "sources",
@@ -120,14 +120,14 @@
  "motion": [
   {
    "shot": 0,
-   "mean_motion": 10.4,
-   "min_motion": 5.9,
+   "mean_motion": 10.58,
+   "min_motion": 5.91,
    "longest_still_frames": 0
   },
   {
    "shot": 1,
-   "mean_motion": 14.65,
-   "min_motion": 1.93,
+   "mean_motion": 14.98,
+   "min_motion": 4.98,
    "longest_still_frames": 0
   },
   {
@@ -138,171 +138,171 @@
   },
   {
    "shot": 3,
-   "mean_motion": 9.15,
+   "mean_motion": 9.17,
    "min_motion": 1.87,
    "longest_still_frames": 0
   },
   {
    "shot": 4,
-   "mean_motion": 4.02,
-   "min_motion": 1.14,
+   "mean_motion": 3.88,
+   "min_motion": 1.19,
    "longest_still_frames": 0
   },
   {
    "shot": 5,
    "mean_motion": 3.09,
-   "min_motion": 2.14,
+   "min_motion": 2.13,
    "longest_still_frames": 0
   },
   {
    "shot": 6,
-   "mean_motion": 2.82,
-   "min_motion": 1.26,
+   "mean_motion": 2.88,
+   "min_motion": 1.34,
    "longest_still_frames": 0
   },
   {
    "shot": 7,
-   "mean_motion": 3.27,
+   "mean_motion": 3.35,
    "min_motion": 0.65,
    "longest_still_frames": 0
   },
   {
    "shot": 8,
-   "mean_motion": 13.27,
-   "min_motion": 7.16,
+   "mean_motion": 13.22,
+   "min_motion": 7.17,
    "longest_still_frames": 0
   },
   {
    "shot": 9,
-   "mean_motion": 10.03,
-   "min_motion": 6.29,
+   "mean_motion": 10.05,
+   "min_motion": 6.28,
    "longest_still_frames": 0
   },
   {
    "shot": 10,
-   "mean_motion": 4.66,
-   "min_motion": 3.4,
+   "mean_motion": 4.63,
+   "min_motion": 3.41,
    "longest_still_frames": 0
   },
   {
    "shot": 11,
-   "mean_motion": 5.83,
-   "min_motion": 2.66,
+   "mean_motion": 5.98,
+   "min_motion": 2.91,
    "longest_still_frames": 0
   },
   {
    "shot": 12,
    "mean_motion": 4.54,
-   "min_motion": 3.52,
+   "min_motion": 3.53,
    "longest_still_frames": 0
   },
   {
    "shot": 13,
-   "mean_motion": 11.64,
-   "min_motion": 2.75,
+   "mean_motion": 11.62,
+   "min_motion": 2.76,
    "longest_still_frames": 0
   },
   {
    "shot": 14,
-   "mean_motion": 17.37,
-   "min_motion": 8.04,
+   "mean_motion": 18.3,
+   "min_motion": 8.03,
    "longest_still_frames": 0
   },
   {
    "shot": 15,
-   "mean_motion": 7.4,
-   "min_motion": 2.24,
+   "mean_motion": 7.39,
+   "min_motion": 2.23,
    "longest_still_frames": 0
   },
   {
    "shot": 16,
    "mean_motion": 4.73,
-   "min_motion": 1.53,
+   "min_motion": 1.52,
    "longest_still_frames": 0
   },
   {
    "shot": 17,
-   "mean_motion": 9.89,
-   "min_motion": 3.07,
+   "mean_motion": 10.12,
+   "min_motion": 3.06,
    "longest_still_frames": 0
   },
   {
    "shot": 18,
-   "mean_motion": 17.66,
-   "min_motion": 8.83,
+   "mean_motion": 19.5,
+   "min_motion": 15.48,
    "longest_still_frames": 0
   },
   {
    "shot": 19,
-   "mean_motion": 9.31,
-   "min_motion": 6.49,
+   "mean_motion": 9.32,
+   "min_motion": 6.47,
    "longest_still_frames": 0
   },
   {
    "shot": 20,
-   "mean_motion": 21.12,
-   "min_motion": 16.17,
+   "mean_motion": 21.07,
+   "min_motion": 16.19,
    "longest_still_frames": 0
   },
   {
    "shot": 21,
-   "mean_motion": 8.89,
-   "min_motion": 5.21,
+   "mean_motion": 9.28,
+   "min_motion": 5.19,
    "longest_still_frames": 0
   },
   {
    "shot": 22,
    "mean_motion": 17.02,
-   "min_motion": 12.88,
+   "min_motion": 12.86,
    "longest_still_frames": 0
   },
   {
    "shot": 23,
-   "mean_motion": 13.91,
-   "min_motion": 5.52,
+   "mean_motion": 13.63,
+   "min_motion": 5.08,
    "longest_still_frames": 0
   },
   {
    "shot": 24,
-   "mean_motion": 5.01,
-   "min_motion": 2.07,
+   "mean_motion": 4.92,
+   "min_motion": 2.08,
    "longest_still_frames": 0
   },
   {
    "shot": 25,
    "mean_motion": 2.87,
-   "min_motion": 1.22,
+   "min_motion": 1.37,
    "longest_still_frames": 0
   }
  ],
  "audio": {
-  "lufs": -13.9,
-  "lra": 2.0,
-  "true_peak": -1.4
+  "lufs": -14.1,
+  "lra": 2.4,
+  "true_peak": -1.5
  },
  "lip_sync": {
-  "host_frames": 194,
-  "best_correlation": 0.7,
+  "host_frames": 191,
+  "best_correlation": 0.75,
   "best_lag_ms": 0,
-  "correlation_at_zero": 0.7
+  "correlation_at_zero": 0.75
  },
  "foot_contact": {
-  "planted_samples": 527,
+  "planted_samples": 517,
   "median_slip_ratio": 0.05,
-  "p90_slip_ratio": 0.392,
+  "p90_slip_ratio": 0.494,
   "max_knee_bend_deg": 142.8
  },
  "review": {
   "reviewer": "Claude, same agent that made the video; frames viewed at 3/s plus 9/s on key action. Audio measured, not heard.",
-  "video_sha256": "e355f9981c66af9a6fce30c9a662ce0165ef89a0ae368c3cc5ffea63bfcf0963",
+  "video_sha256": "2d6addfa05931feed1a4fbeb210e320134760cdfebff425cc39a4de0e2217eae",
   "scores": {
    "hook": {
     "points": 14,
-    "evidence": "Frame 0 already shows the keeper sprinting at the camera with his empty goal behind him, a 1-1 clock and '10 SECONDS LEFT'; the spoken hook is complete by 3.3 s."
+    "evidence": "Frame 0 shows the keeper sprinting at the camera with his empty goal behind him, a 1-1 clock and '10 SECONDS LEFT'; the spoken hook is complete by 3.1 s."
    },
    "storytelling": {
     "points": 14,
-    "evidence": "Stakes at 3.4 s, 'not even their goalkeeper' twist at 9 s, false ending with Scarborough celebrating at 15-21 s, goal at 28 s, quiet walk-off at 36 s, question at the end."
+    "evidence": "Stakes at 3.3 s, twist at 9 s with the keeper running past behind the host, false ending at 15-20 s, goal at 27 s, quiet walk-off at 35 s, question at the end."
    },
    "character_animation": {
     "points": 22,
@@ -314,7 +314,7 @@
    },
    "narration": {
     "points": 7,
-    "evidence": "100% of words recognised alone and 98.7% in the final mix, 8-19 dB above background. Held at 7 because no human has listened for warmth or robotic delivery."
+    "evidence": "Male voice am_fenrir: widest pitch range of the male voices tested (4.4 semitones), 99.1% of words recognised in the final mix, 8.8-21 dB above background. Held at 7 until the owner has listened."
    },
    "editing_pacing": {
     "points": 9,

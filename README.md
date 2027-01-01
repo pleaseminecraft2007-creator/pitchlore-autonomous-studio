@@ -6,7 +6,7 @@ Makes, checks and publishes character-led 3D football stories for @pitchlorefc. 
 |---|---|---|
 | Research, script, storyboard, creative review | Claude scheduled task (cloud) | part of the Claude plan's usage; **no separate API credits**. Needs GitHub connected |
 | Voice, render, sound, edit, quality gates | GitHub Actions `produce` | free minutes |
-| Posting | GitHub Actions `publish`, separate from production | Meta API free; Upload-Post free plan 10 per 30 days |
+| Posting | GitHub Actions `publish`, separate from production | Meta API free; Buffer free plan (default), 10 waiting per channel |
 | Insights, health check | GitHub Actions `monitor` | free minutes |
 | Control from a phone | Private Claude page behind your login | free |
 
@@ -42,7 +42,7 @@ Intent is saved before the network call. A timeout is never retried blindly: the
 **Meta API** (`META_LOGIN=facebook`, resumable upload, no file hosting needed): a Professional Instagram account linked to a Facebook Page, a Meta app, and a token with `instagram_basic`, `instagram_content_publish`, `pages_read_engagement`, plus `instagram_manage_insights` for analytics. With `META_LOGIN=instagram` Meta fetches the video from a public URL instead, so that route needs storage such as R2. Posts carry Meta's AI label.
 
 ## Voice
-Kokoro-82M, voice `af_bella`. Model and weights Apache-2.0. Eight voices were measured for recognition accuracy and pitch range; change `voice.id` to switch. Piper was not chosen because each Piper voice carries its own dataset licence.
+Kokoro-82M, voice `am_fenrir`. Model and weights Apache-2.0. Eight voices were measured for recognition accuracy and pitch range; change `voice.id` to switch. Piper was not chosen because each Piper voice carries its own dataset licence.
 
 ## Licences
 Three.js, esbuild, Rhubarb: MIT. Kokoro, sherpa-onnx, puppeteer-core: Apache-2.0. Parakeet TDT: CC-BY-4.0 (timing only, nothing of it is in the video). Anton font: OFL. All characters, sound effects and music are made by this code.

@@ -3,64 +3,64 @@
  "stages": {
   "validate": {
    "status": "ok",
-   "hash": "fb7a606140b3a27a",
+   "hash": "42177df70cab4825",
    "seconds": 0.0,
-   "at": "2027-01-01T07:13:55+00:00"
+   "at": "2027-01-01T07:26:14+00:00"
   },
   "voice": {
    "status": "ok",
-   "hash": "396664ce7fc8a336",
-   "seconds": 86.3,
-   "at": "2027-01-01T06:55:58+00:00"
+   "hash": "8491aa486fa27864",
+   "seconds": 49.4,
+   "at": "2027-01-01T07:27:03+00:00"
   },
   "compile": {
    "status": "ok",
-   "hash": "ca7a88ada38853ed",
-   "seconds": 0.2,
-   "at": "2027-01-01T07:13:56+00:00"
+   "hash": "e2927b9dd001588c",
+   "seconds": 0.1,
+   "at": "2027-01-01T07:27:04+00:00"
   },
   "render": {
    "status": "ok",
-   "hash": "923b109257b80853",
-   "seconds": 24.2,
-   "at": "2027-01-01T07:14:20+00:00"
+   "hash": "7c759d63f08dbce5",
+   "seconds": 425.8,
+   "at": "2027-01-01T07:34:09+00:00"
   },
   "sound": {
    "status": "ok",
-   "hash": "9498890195cea3e6",
-   "seconds": 18.5,
-   "at": "2027-01-01T07:14:38+00:00"
+   "hash": "b3da6b818616f1dc",
+   "seconds": 16.8,
+   "at": "2027-01-01T07:34:26+00:00"
   },
   "captions": {
    "status": "ok",
-   "hash": "53ba6846cbfdf2a1",
+   "hash": "d683318c39ddeda3",
    "seconds": 0.0,
-   "at": "2027-01-01T07:14:38+00:00"
+   "at": "2027-01-01T07:34:26+00:00"
   },
   "assemble": {
    "status": "ok",
-   "hash": "1644fe8576760521",
-   "seconds": 86.7,
-   "at": "2027-01-01T07:16:05+00:00"
+   "hash": "fd7efde29991a0b5",
+   "seconds": 75.7,
+   "at": "2027-01-01T07:35:42+00:00"
   },
   "quality": {
    "status": "ok",
    "hash": "da39a3ee5e6b4b0d",
-   "seconds": 25.3,
-   "at": "2027-01-01T07:16:30+00:00"
+   "seconds": 22.8,
+   "at": "2027-01-01T07:36:05+00:00"
   },
   "package": {
    "status": "ok",
    "hash": "da39a3ee5e6b4b0d",
-   "seconds": 3.9,
-   "at": "2027-01-01T07:16:34+00:00"
+   "seconds": 2.5,
+   "at": "2027-01-01T07:36:07+00:00"
   }
  },
  "publications": {},
  "revisions": 0,
  "approval": "pending",
  "title": "The Goalkeeper Who Left His Goal",
- "updated": "2027-01-01T07:17:22+00:00",
+ "updated": "2027-01-01T08:12:30+00:00",
  "qc": {
   "technical_pass": true,
   "score": 89,
@@ -70,25 +70,25 @@
   ],
   "failed": []
  },
- "video_sha256": "e355f9981c66af9a6fce30c9a662ce0165ef89a0ae368c3cc5ffea63bfcf0963",
+ "video_sha256": "2d6addfa05931feed1a4fbeb210e320134760cdfebff425cc39a4de0e2217eae",
  "package": {
   "caption": "95th minute. Last corner. And the goalkeeper leaves his goal. 🧤⚽\n\n8 May 1999: Carlisle United need a win to stay in the Football League. Jimmy Glass, an emergency loan keeper playing his third and final game for them, goes up for the last corner of the season.\n\nIs this the greatest goal a goalkeeper has ever scored? If not, who beats it? 👇\n\nSources: FourFourTwo, Sky Sports, ITV News, Wikipedia\n\nTrue story · animated reconstruction, not likenesses\n\n#FootballHistory #Goalkeeper #CarlisleUnited #FootballStories #PitchLore",
   "cover": "cover.jpg",
-  "duration": 41.8,
+  "duration": 40.56667,
   "ai_generated": true
  },
  "status": "ready_for_review",
  "review": {
   "reviewer": "Claude, same agent that made the video; frames viewed at 3/s plus 9/s on key action. Audio measured, not heard.",
-  "video_sha256": "e355f9981c66af9a6fce30c9a662ce0165ef89a0ae368c3cc5ffea63bfcf0963",
+  "video_sha256": "2d6addfa05931feed1a4fbeb210e320134760cdfebff425cc39a4de0e2217eae",
   "scores": {
    "hook": {
     "points": 14,
-    "evidence": "Frame 0 already shows the keeper sprinting at the camera with his empty goal behind him, a 1-1 clock and '10 SECONDS LEFT'; the spoken hook is complete by 3.3 s."
+    "evidence": "Frame 0 shows the keeper sprinting at the camera with his empty goal behind him, a 1-1 clock and '10 SECONDS LEFT'; the spoken hook is complete by 3.1 s."
    },
    "storytelling": {
     "points": 14,
-    "evidence": "Stakes at 3.4 s, 'not even their goalkeeper' twist at 9 s, false ending with Scarborough celebrating at 15-21 s, goal at 28 s, quiet walk-off at 36 s, question at the end."
+    "evidence": "Stakes at 3.3 s, twist at 9 s with the keeper running past behind the host, false ending at 15-20 s, goal at 27 s, quiet walk-off at 35 s, question at the end."
    },
    "character_animation": {
     "points": 22,
@@ -100,7 +100,7 @@
    },
    "narration": {
     "points": 7,
-    "evidence": "100% of words recognised alone and 98.7% in the final mix, 8-19 dB above background. Held at 7 because no human has listened for warmth or robotic delivery."
+    "evidence": "Male voice am_fenrir: widest pitch range of the male voices tested (4.4 semitones), 99.1% of words recognised in the final mix, 8.8-21 dB above background. Held at 7 until the owner has listened."
    },
    "editing_pacing": {
     "points": 9,

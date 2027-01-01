@@ -4,9 +4,9 @@
  "kind": "true_story",
  "fps": 30,
  "voice": {
-  "id": "af_bella",
+  "id": "am_fenrir",
   "lang": "en-us",
-  "speed": 1.1
+  "speed": 1.04
  },
  "lead_in": 0.1,
  "tail": 0.35,
@@ -626,8 +626,8 @@
    },
    "actors": [
     {
-     "id": "juno",
-     "char": "juno",
+     "id": "jax",
+     "char": "jax",
      "at": [
       4.85,
       31
@@ -3220,8 +3220,8 @@
    },
    "actors": [
     {
-     "id": "juno",
-     "char": "juno",
+     "id": "jax",
+     "char": "jax",
      "at": [
       5,
       31

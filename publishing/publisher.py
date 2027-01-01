@@ -8,6 +8,7 @@ class Retryable(Exception): "definitely not published; safe to retry"
 class AuthExpired(Exception): "credentials need renewing"
 def adapter(name):
     if name == "meta": from publishing.meta import Meta; return Meta()
+    if name == "buffer": raise KeyError("none: Buffer posts go through the Claude connector; see CLAUDE.md, Posting with Buffer")
     if name == "upload_post": from publishing.upload_post import UploadPost; return UploadPost()
     raise ValueError(name)
 def blockers(E, cf):
@@ -66,7 +67,7 @@ def run(only=None, now=None, ad=None):
         w = blockers(E, cf)   # decide before touching credentials or the network
         if w: skipped.append({"id": E["id"], "published": False, "why": w}); continue
         try: a = ad or adapter(cf["publisher"])
-        except KeyError as x: return {"published": False, "why": [f"missing secret {x.args[0]}"]}
+        except KeyError as x: return {"published": False, "why": [x.args[0][6:] if x.args[0].startswith("none: ") else f"missing secret {x.args[0]}"]}
         r = publish_episode(E, cf, a)
         if r["published"]:
             if slot: d = S.read(S.DATA/"slots.json", {}); d[slot] = E["id"]; S.write(S.DATA/"slots.json", d)

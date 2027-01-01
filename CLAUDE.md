@@ -20,3 +20,10 @@ Work on branches; `pytest -q` and a motion sheet must pass before main. Renderer
 
 ## Phone dashboard
 Page `PitchLore control room`, slug `0dbb80b2-e32d-4874-8e2d-eeec3f570364`. Start of every run: read `studio/control` and `episodes/*`. Apply with `pipeline.py pause|resume|mode|approve|reject`. An approval counts only if `decided_sha` equals the episode's `video_sha256`. AUTOPILOT only ever comes from the owner's own change there or in chat. Then set `studio/state.applied` to the control's `changed` value and refresh state, plan, analytics and the newest episode (720p copy to `media/<id>.mp4`).
+
+## Posting with Buffer (default)
+Free plan: 3 channels, up to 10 posts waiting per channel, refills as they go out. Organisation `6b375551ce39b8995695a51d`.
+1. `pipeline.py status`: the episode must be publishable and, in REVIEW, approved by the owner for this exact file. No blockers, one post per slot.
+2. `list_posts` first: if the same caption or asset is already scheduled, sending or sent on a channel, stop. After any timeout, look before trying again.
+3. `upload_client_file` once (the container may be re-stamped on storage; compare stream hashes, not the file hash), then one `create_post` per channel: Instagram `type reel`, `shouldShareToFeed true`, `isAiGenerated true`, `thumbnailOffset 1500`; YouTube `type short`, `categoryId 17`, `isAiGenerated true`, `madeForKids false`. Use `customScheduled` in Los Angeles time.
+4. After the due time, `get_post` until `sent`, then record the link in `data/episodes/<id>.json`. Custom cover images are not on the free plan; the thumbnail offset picks a frame.
