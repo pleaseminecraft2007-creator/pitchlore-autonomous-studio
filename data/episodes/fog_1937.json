@@ -1,0 +1,81 @@
+{
+ "id": "fog_1937",
+ "stages": {
+  "validate": {
+   "status": "ok",
+   "hash": "206328d6d4fb34dd",
+   "seconds": 0.0,
+   "at": "2027-01-01T09:52:35+00:00"
+  },
+  "voice": {
+   "status": "ok",
+   "hash": "86e455b3bca104fd",
+   "seconds": 63.0,
+   "at": "2027-01-01T09:53:38+00:00"
+  },
+  "compile": {
+   "status": "ok",
+   "hash": "14d297da6cc0cfd8",
+   "seconds": 0.2,
+   "at": "2027-01-01T09:53:39+00:00"
+  },
+  "render": {
+   "status": "ok",
+   "hash": "31c4a242a27bea05",
+   "seconds": 553.0,
+   "at": "2027-01-01T10:02:52+00:00"
+  },
+  "sound": {
+   "status": "ok",
+   "hash": "8199aa4d4fcbd25f",
+   "seconds": 19.8,
+   "at": "2027-01-01T10:03:11+00:00"
+  },
+  "captions": {
+   "status": "ok",
+   "hash": "bc31aeaa060a3f19",
+   "seconds": 0.0,
+   "at": "2027-01-01T10:03:11+00:00"
+  },
+  "assemble": {
+   "status": "ok",
+   "hash": "13af5fcd376be3b8",
+   "seconds": 81.3,
+   "at": "2027-01-01T10:04:33+00:00"
+  },
+  "quality": {
+   "status": "ok",
+   "hash": "da39a3ee5e6b4b0d",
+   "seconds": 25.7,
+   "at": "2027-01-01T10:04:58+00:00"
+  },
+  "package": {
+   "status": "ok",
+   "hash": "da39a3ee5e6b4b0d",
+   "seconds": 2.5,
+   "at": "2027-01-01T10:05:01+00:00"
+  }
+ },
+ "publications": {},
+ "revisions": 0,
+ "approval": "pending",
+ "title": "The Keeper Nobody Told",
+ "updated": "2027-01-01T10:05:01+00:00",
+ "qc": {
+  "technical_pass": true,
+  "score": null,
+  "publishable": false,
+  "reasons": [
+   "no creative review yet"
+  ],
+  "failed": []
+ },
+ "video_sha256": "8008fed6841c1c55fe487d34b16365dee1247ab9e9912406122e016afe59c7cb",
+ "package": {
+  "caption": "The match was over. Nobody told the goalkeeper. 🌫️🧤\n\nChristmas Day 1937, Chelsea v Charlton Athletic at Stamford Bridge. Fog ends the game after 61 minutes at 1-1, and Sam Bartram stays in his goal for about 15 more, sure his team must be attacking. In his own telling a policeman found him. Newspapers that week said it was a search party.\n\nWho in your team would still be standing there? 👇\n\nSources: Associated Press and Montreal Gazette (27 Dec 1937), Bartram's autobiography, Charlton Athletic\n\nTrue story · animated reconstruction, not likenesses\n\n#FootballHistory #Goalkeeper #CharltonAthletic #FootballStories #PitchLore",
+  "cover": "cover.jpg",
+  "duration": 47.8,
+  "ai_generated": true
+ },
+ "status": "ready_for_review"
+}

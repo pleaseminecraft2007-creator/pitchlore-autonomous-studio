@@ -37,3 +37,12 @@
 {"at": "2027-01-01T07:35:42+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "assemble", "seconds": 75.7}
 {"at": "2027-01-01T07:36:05+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "quality", "seconds": 22.8}
 {"at": "2027-01-01T07:36:07+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "package", "seconds": 2.5}
+{"at": "2027-01-01T09:52:35+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "validate", "seconds": 0.0}
+{"at": "2027-01-01T09:53:38+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "voice", "seconds": 63.0}
+{"at": "2027-01-01T09:53:39+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "compile", "seconds": 0.2}
+{"at": "2027-01-01T10:02:52+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "render", "seconds": 553.0}
+{"at": "2027-01-01T10:03:11+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "sound", "seconds": 19.8}
+{"at": "2027-01-01T10:03:11+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "captions", "seconds": 0.0}
+{"at": "2027-01-01T10:04:33+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "assemble", "seconds": 81.3}
+{"at": "2027-01-01T10:04:58+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "quality", "seconds": 25.7}
+{"at": "2027-01-01T10:05:01+00:00", "kind": "stage_ok", "episode": "fog_1937", "stage": "package", "seconds": 2.5}
