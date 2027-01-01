@@ -31,6 +31,8 @@ pytest -q
 | Blender 5.3 Eevee, software GPU, 16 samples | 31 | about 11 h |
 | **Three.js cel shading, headless Chrome, software GPU** | **0.36** (two workers) | **about 8 min** |
 
+Measured on GitHub (run 53113036285, 1 January 2027): about 3.8 s a frame, and the 60-minute limit cancelled the job with 906 of 1,217 frames drawn. A 45 s video would need about 85 minutes there, so episodes are rendered in the Claude workspace for now.
+
 Real skinned 3D skeletons, two-bone IK legs and arms, planted-foot gait, ballistic ball flight, contact solved from the posed foot/head/hand, reactive net. Every frame depends only on its time, so shots render in parallel, cache by content hash and resume after a crash.
 
 ## Where each pipeline step lives
