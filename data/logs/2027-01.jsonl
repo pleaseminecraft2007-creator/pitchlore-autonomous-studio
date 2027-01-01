@@ -1,0 +1,30 @@
+{"at": "2027-01-01T06:54:14+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "validate", "seconds": 0.0}
+{"at": "2027-01-01T06:55:58+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "voice", "seconds": 86.3}
+{"at": "2027-01-01T06:55:58+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "compile", "seconds": 0.0}
+{"at": "2027-01-01T07:03:32+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "render", "seconds": 454.6}
+{"at": "2027-01-01T07:03:51+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "sound", "seconds": 18.9}
+{"at": "2027-01-01T07:03:51+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "captions", "seconds": 0.0}
+{"at": "2027-01-01T07:05:13+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "assemble", "seconds": 81.6}
+{"at": "2027-01-01T07:05:37+00:00", "kind": "stage_failed", "episode": "glass_1999", "stage": "quality", "error": "quality gates failed: lip_sync"}
+{"at": "2027-01-01T07:07:12+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "compile", "seconds": 0.1}
+{"at": "2027-01-01T07:08:44+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "render", "seconds": 92.8}
+{"at": "2027-01-01T07:09:04+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "sound", "seconds": 19.7}
+{"at": "2027-01-01T07:09:04+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "captions", "seconds": 0.0}
+{"at": "2027-01-01T07:10:28+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "assemble", "seconds": 84.1}
+{"at": "2027-01-01T07:10:53+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "quality", "seconds": 25.2}
+{"at": "2027-01-01T07:10:56+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "package", "seconds": 2.6}
+{"at": "2027-01-01T07:11:20+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "validate", "seconds": 0.0}
+{"at": "2027-01-01T07:11:20+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "compile", "seconds": 0.1}
+{"at": "2027-01-01T07:11:44+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "render", "seconds": 24.1}
+{"at": "2027-01-01T07:12:02+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "sound", "seconds": 18.2}
+{"at": "2027-01-01T07:12:02+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "captions", "seconds": 0.0}
+{"at": "2027-01-01T07:13:24+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "assemble", "seconds": 81.7}
+{"at": "2027-01-01T07:13:48+00:00", "kind": "stage_failed", "episode": "glass_1999", "stage": "quality", "error": "quality gates failed: voice_above_background"}
+{"at": "2027-01-01T07:13:55+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "validate", "seconds": 0.0}
+{"at": "2027-01-01T07:13:56+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "compile", "seconds": 0.2}
+{"at": "2027-01-01T07:14:20+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "render", "seconds": 24.2}
+{"at": "2027-01-01T07:14:38+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "sound", "seconds": 18.5}
+{"at": "2027-01-01T07:14:38+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "captions", "seconds": 0.0}
+{"at": "2027-01-01T07:16:05+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "assemble", "seconds": 86.8}
+{"at": "2027-01-01T07:16:30+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "quality", "seconds": 25.3}
+{"at": "2027-01-01T07:16:34+00:00", "kind": "stage_ok", "episode": "glass_1999", "stage": "package", "seconds": 3.9}

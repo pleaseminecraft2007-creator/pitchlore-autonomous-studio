@@ -1,0 +1,10 @@
+{"reviewer":"Claude, same agent that made the video; frames viewed at 3/s plus 9/s on key action. Audio measured, not heard.",
+"video_sha256":"e355f9981c66af9a6fce30c9a662ce0165ef89a0ae368c3cc5ffea63bfcf0963",
+"scores":{
+"hook":{"points":14,"evidence":"Frame 0 already shows the keeper sprinting at the camera with his empty goal behind him, a 1-1 clock and '10 SECONDS LEFT'; the spoken hook is complete by 3.3 s."},
+"storytelling":{"points":14,"evidence":"Stakes at 3.4 s, 'not even their goalkeeper' twist at 9 s, false ending with Scarborough celebrating at 15-21 s, goal at 28 s, quiet walk-off at 36 s, question at the end."},
+"character_animation":{"points":22,"evidence":"Full run, volley, header, dive, kneel and cheer cycles; median foot slip 5%; volley contact exact at 27.9 s. Marked down: shirts do not move as cloth, hands stay in one shape, some foot slip at touchdown."},
+"visual_quality":{"points":13,"evidence":"Consistent cel shading, shadows, 3D stands and net. Marked down: background crowd is simple up close at 3.4-5.8 s and scarf tassels read as buttons."},
+"narration":{"points":7,"evidence":"100% of words recognised alone and 98.7% in the final mix, 8-19 dB above background. Held at 7 because no human has listened for warmth or robotic delivery."},
+"editing_pacing":{"points":9,"evidence":"26 shots, 1.6 s average, cuts land on story words; no overlapping captions; score flips to 2-1 on the celebration cut."},
+"accuracy_originality":{"points":10,"evidence":"Every spoken claim maps to the five stored sources; kits, faces, sound and music are original; on-screen label says animated reconstruction, not likenesses."}}}

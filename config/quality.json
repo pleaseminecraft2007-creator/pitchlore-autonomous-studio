@@ -1,0 +1,23 @@
+{
+ "min_score": 90,
+ "weights": {
+  "hook": 15,
+  "storytelling": 15,
+  "character_animation": 25,
+  "visual_quality": 15,
+  "narration": 10,
+  "editing_pacing": 10,
+  "accuracy_originality": 10
+ },
+ "min_seconds": 20,
+ "max_seconds": 75,
+ "max_bytes": 100000000,
+ "max_still_frames": 4,
+ "max_median_slip": 0.12,
+ "min_asr_match": 0.95,
+ "min_mix_match": 0.92,
+ "min_lip_corr": 0.3,
+ "max_lip_lag_ms": 100,
+ "max_revisions": 3,
+ "min_voice_over_bg_db": 7
+}

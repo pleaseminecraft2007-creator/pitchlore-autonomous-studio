@@ -1,0 +1,9 @@
+node_modules/
+build/
+.models/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.part.*
+motion.jpg

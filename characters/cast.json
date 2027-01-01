@@ -1,0 +1,319 @@
+{
+ "juno": {
+  "fem": true,
+  "skin": "#a9683f",
+  "hair": "buns",
+  "hairColor": "#2a1830",
+  "browColor": "#2a1830",
+  "eye": "#3f7d6a",
+  "headphones": "#ff5b3a",
+  "height": 0.96,
+  "bulk": 0.94,
+  "kit": {
+   "shirt": "#138d86",
+   "yoke": "#138d86",
+   "hem": "#f6efe2",
+   "collar": "#ff5b3a",
+   "trim": "#f6efe2",
+   "sleeve": "#f6efe2",
+   "longSleeve": true,
+   "cuff": "#138d86",
+   "shorts": "#2b2d55",
+   "pants": "#2b2d55",
+   "boots": "#ff5b3a",
+   "sole": "#f6efe2",
+   "front": "PL",
+   "numColor": "#f6efe2",
+   "long": true
+  }
+ },
+ "glass": {
+  "skin": "#f0bd98",
+  "hair": "quiff",
+  "hairColor": "#6b3d1e",
+  "eye": "#4a7fa8",
+  "height": 1.05,
+  "kit": {
+   "shirt": "#ff7a1f",
+   "yoke": "#231f3d",
+   "sleeve": "#ff7a1f",
+   "longSleeve": true,
+   "trim": "#231f3d",
+   "collar": "#231f3d",
+   "cuff": "#231f3d",
+   "shorts": "#231f3d",
+   "socks": "#ff7a1f",
+   "sockTop": "#231f3d",
+   "boots": "#f4f4f4",
+   "gloves": "#f6f2e8",
+   "gloveTrim": "#e0392b",
+   "name": "GLASS",
+   "numColor": "#ffffff",
+   "number": " "
+  }
+ },
+ "home1": {
+  "skin": "#e9b08a",
+  "hair": "crop",
+  "hairColor": "#c98a3c",
+  "eye": "#4b6b3a",
+  "kit": {
+   "shirt": "#2458d3",
+   "trim": "#ffffff",
+   "shorts": "#ffffff",
+   "socks": "#2458d3",
+   "sockTop": "#ffffff",
+   "boots": "#1c1a28",
+   "number": "10"
+  }
+ },
+ "home2": {
+  "skin": "#7b4a2f",
+  "hair": "flat",
+  "hairColor": "#17121a",
+  "eye": "#3a2418",
+  "height": 1.03,
+  "bulk": 1.06,
+  "kit": {
+   "shirt": "#2458d3",
+   "trim": "#ffffff",
+   "shorts": "#ffffff",
+   "socks": "#2458d3",
+   "sockTop": "#ffffff",
+   "boots": "#f4f4f4",
+   "number": "9"
+  }
+ },
+ "home3": {
+  "skin": "#f2c7a5",
+  "hair": "messy",
+  "hairColor": "#4a2c1a",
+  "eye": "#5a3a22",
+  "beard": true,
+  "kit": {
+   "shirt": "#2458d3",
+   "trim": "#ffffff",
+   "shorts": "#ffffff",
+   "socks": "#2458d3",
+   "sockTop": "#ffffff",
+   "boots": "#1c1a28",
+   "number": "4"
+  }
+ },
+ "away1": {
+  "skin": "#eab793",
+  "hair": "crop",
+  "hairColor": "#2a1a14",
+  "eye": "#4b6b3a",
+  "bulk": 1.05,
+  "kit": {
+   "shirt": "#1d7a4a",
+   "trim": "#111a14",
+   "shorts": "#111a14",
+   "socks": "#1d7a4a",
+   "sockTop": "#111a14",
+   "boots": "#f4f4f4",
+   "number": "5",
+   "yoke": "#111a14"
+  }
+ },
+ "away2": {
+  "skin": "#b87a4f",
+  "hair": "curly",
+  "hairColor": "#1d1216",
+  "eye": "#3a2418",
+  "kit": {
+   "shirt": "#1d7a4a",
+   "trim": "#111a14",
+   "shorts": "#111a14",
+   "socks": "#1d7a4a",
+   "sockTop": "#111a14",
+   "boots": "#1c1a28",
+   "number": "6",
+   "yoke": "#111a14"
+  }
+ },
+ "awayGK": {
+  "skin": "#f0c3a0",
+  "hair": "bald",
+  "hairColor": "#5a3a22",
+  "eye": "#4a7fa8",
+  "beard": true,
+  "height": 1.06,
+  "bulk": 1.06,
+  "kit": {
+   "shirt": "#8e3fc0",
+   "yoke": "#5f2590",
+   "sleeve": "#8e3fc0",
+   "longSleeve": true,
+   "trim": "#5f2590",
+   "shorts": "#2a1640",
+   "socks": "#8e3fc0",
+   "boots": "#f4f4f4",
+   "gloves": "#ffd23f",
+   "gloveTrim": "#2a1640",
+   "number": "1"
+  }
+ },
+ "coach": {
+  "skin": "#eab793",
+  "hair": "bald",
+  "hairColor": "#8d8f98",
+  "browColor": "#77797f",
+  "eye": "#4a5a6a",
+  "beard": true,
+  "bulk": 1.16,
+  "kit": {
+   "coat": true,
+   "shirt": "#1b2c5e",
+   "yoke": "#2458d3",
+   "longSleeve": true,
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "cuff": "#ffffff",
+   "shorts": "#22222e",
+   "pants": "#22222e",
+   "boots": "#1c1a28",
+   "numColor": "#ffffff"
+  }
+ },
+ "ref": {
+  "skin": "#c68658",
+  "hair": "crop",
+  "hairColor": "#1c1414",
+  "eye": "#3a2418",
+  "kit": {
+   "shirt": "#1c1c28",
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "shorts": "#1c1c28",
+   "socks": "#1c1c28",
+   "sockTop": "#ffffff",
+   "boots": "#1c1a28"
+  }
+ },
+ "fanB1": {
+  "skin": "#f2c7a5",
+  "hair": "messy",
+  "hairColor": "#a3602c",
+  "eye": "#4a7fa8",
+  "scarf": [
+   "#1b2c5e",
+   "#ffffff"
+  ],
+  "kit": {
+   "shirt": "#2458d3",
+   "trim": "#ffffff",
+   "shorts": "#39415e",
+   "pants": "#39415e",
+   "boots": "#f4f4f4"
+  }
+ },
+ "fanB2": {
+  "fem": true,
+  "skin": "#8d5a3a",
+  "hair": "curly",
+  "hairColor": "#22151c",
+  "eye": "#3a2418",
+  "scarf": [
+   "#ffffff",
+   "#2458d3"
+  ],
+  "height": 0.95,
+  "kit": {
+   "shirt": "#ffcf5a",
+   "longSleeve": true,
+   "trim": "#ffffff",
+   "shorts": "#2b3a67",
+   "pants": "#2b3a67",
+   "boots": "#e0563a"
+  }
+ },
+ "fanB3": {
+  "skin": "#e2a67f",
+  "hair": "bald",
+  "hairColor": "#555",
+  "eye": "#5a3a22",
+  "beard": true,
+  "bulk": 1.2,
+  "cap": "#2458d3",
+  "kit": {
+   "shirt": "#e9edf7",
+   "trim": "#2458d3",
+   "shorts": "#4a4f63",
+   "pants": "#4a4f63",
+   "boots": "#1c1a28"
+  }
+ },
+ "fanR1": {
+  "skin": "#f2c7a5",
+  "hair": "crop",
+  "hairColor": "#3a2418",
+  "eye": "#4b6b3a",
+  "scarf": [
+   "#8f1d24",
+   "#ffffff"
+  ],
+  "kit": {
+   "shirt": "#d8262c",
+   "trim": "#ffffff",
+   "shorts": "#39415e",
+   "pants": "#39415e",
+   "boots": "#f4f4f4"
+  }
+ },
+ "fanR2": {
+  "fem": true,
+  "skin": "#eab793",
+  "hair": "pony",
+  "hairColor": "#d9a441",
+  "eye": "#4a7fa8",
+  "scarf": [
+   "#ffffff",
+   "#8f1d24"
+  ],
+  "height": 0.95,
+  "kit": {
+   "shirt": "#d8262c",
+   "longSleeve": true,
+   "trim": "#ffffff",
+   "shorts": "#2b2d3a",
+   "pants": "#2b2d3a",
+   "boots": "#f4f4f4"
+  }
+ },
+ "fanR3": {
+  "skin": "#8d5a3a",
+  "hair": "flat",
+  "hairColor": "#17121a",
+  "eye": "#3a2418",
+  "bulk": 1.15,
+  "cap": "#d8262c",
+  "kit": {
+   "shirt": "#f4f0e6",
+   "trim": "#d8262c",
+   "shorts": "#4a4f63",
+   "pants": "#4a4f63",
+   "boots": "#1c1a28"
+  }
+ },
+ "oldGK": {
+  "skin": "#eab793",
+  "hair": "crop",
+  "hairColor": "#8a5a2c",
+  "eye": "#4b6b3a",
+  "kit": {
+   "shirt": "#9aa3b5",
+   "yoke": "#6d7689",
+   "sleeve": "#9aa3b5",
+   "longSleeve": true,
+   "trim": "#6d7689",
+   "shorts": "#3b4154",
+   "socks": "#9aa3b5",
+   "boots": "#1c1a28",
+   "gloves": "#4fc3f7",
+   "gloveTrim": "#ffffff",
+   "number": "1"
+  }
+ }
+}

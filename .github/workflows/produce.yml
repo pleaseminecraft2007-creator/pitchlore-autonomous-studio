@@ -1,0 +1,47 @@
+name: produce
+# Renders storyboards that have no finished video yet. Never publishes.
+on:
+  workflow_dispatch: { inputs: { episode: { description: "episode id (blank = next unfinished)", default: "" } } }
+  push: { branches: [main], paths: ["storyboards/**"] }
+permissions: { contents: write }
+concurrency: { group: produce, cancel-in-progress: false }
+jobs:
+  produce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env: { PITCHLORE_MODELS: "${{ github.workspace }}/.models" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: pip install -r requirements.txt && npm ci
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/cache@v4
+        with: { path: .models, key: models-v1 }
+      - run: tools/fetch_models.sh
+      - id: pick
+        env: { WANT: "${{ inputs.episode }}" }
+        run: python tools/next_episode.py "$WANT" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4   # finished shots survive a killed run
+        if: steps.pick.outputs.id != ''
+        with: { path: "build/${{ steps.pick.outputs.id }}", key: "build-${{ steps.pick.outputs.id }}-${{ github.run_id }}", restore-keys: "build-${{ steps.pick.outputs.id }}-" }
+      - if: steps.pick.outputs.id != ''
+        env: { EP: "${{ steps.pick.outputs.id }}" }
+        run: python pipeline.py produce "$EP"
+      - if: always() && steps.pick.outputs.id != ''
+        uses: actions/cache/save@v4
+        with: { path: "build/${{ steps.pick.outputs.id }}", key: "build-${{ steps.pick.outputs.id }}-${{ github.run_id }}-${{ github.run_attempt }}" }
+      - if: always() && steps.pick.outputs.id != ''
+        uses: actions/upload-artifact@v4
+        with:   # about 50 MB; 5 days keeps a daily video under the free plan's 500 MB
+          name: "episode-${{ steps.pick.outputs.id }}"
+          retention-days: 5
+          path: |
+            build/${{ steps.pick.outputs.id }}/*.mp4
+            build/${{ steps.pick.outputs.id }}/*.json
+            build/${{ steps.pick.outputs.id }}/cover.jpg
+            build/${{ steps.pick.outputs.id }}/caption.txt
+      - if: always()
+        run: tools/commit_state.sh "produce ${{ steps.pick.outputs.id }}"

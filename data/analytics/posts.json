@@ -1,0 +1,131 @@
+{
+ "source": "Instagram Insights via Upload-Post",
+ "as_of": "2027-01-01T06:21:00+00:00",
+ "account": {
+  "followers": 7,
+  "reach_30d": 2973,
+  "views_30d": 4050
+ },
+ "posts": [
+  {
+   "id": "18025883129732105",
+   "title": "Barbados own goal",
+   "topic": "history",
+   "animation": "stills",
+   "hook": "claim",
+   "metrics": {
+    "views": 174,
+    "avg_watch_s": 11.571,
+    "skip_rate": 43.8,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18119696870134645",
+   "title": "Ceni 129 goals",
+   "topic": "history",
+   "animation": "stills",
+   "hook": "claim",
+   "metrics": {
+    "views": 142,
+    "avg_watch_s": 8.492,
+    "skip_rate": 55.4,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18013136730035986",
+   "title": "Won without touching the ball",
+   "topic": "tactics",
+   "animation": "animated",
+   "hook": "claim",
+   "metrics": {
+    "views": 1486,
+    "avg_watch_s": 13.238,
+    "skip_rate": 31.6,
+    "likes": 32,
+    "comments": 1,
+    "shares": 19
+   }
+  },
+  {
+   "id": "18099281771697944",
+   "title": "Marble race",
+   "topic": "science",
+   "animation": "animated_physics",
+   "hook": "question",
+   "metrics": {
+    "views": 159,
+    "avg_watch_s": 8.799,
+    "skip_rate": 43.5,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18132810034902544",
+   "title": "94:48 defending choice",
+   "topic": "tactics",
+   "animation": "animated",
+   "hook": "situation",
+   "metrics": {
+    "views": 1618,
+    "avg_watch_s": 16.383,
+    "skip_rate": 35.0,
+    "likes": 27,
+    "comments": 4,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18128795965728026",
+   "title": "Keeper's Gamble ep 1",
+   "topic": "fiction",
+   "animation": "stills",
+   "hook": "situation",
+   "metrics": {
+    "views": 160,
+    "avg_watch_s": 7.401,
+    "skip_rate": 54.3,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18125358205951384",
+   "title": "Scout's Blind Spot ep 1",
+   "topic": "fiction",
+   "animation": "stills",
+   "hook": "situation",
+   "metrics": {
+    "views": 193,
+    "avg_watch_s": 9.365,
+    "skip_rate": 55.5,
+    "likes": 6,
+    "comments": 1,
+    "shares": 0
+   }
+  },
+  {
+   "id": "18097268381296418",
+   "title": "Last Trial ep 1",
+   "topic": "fiction",
+   "animation": "stills",
+   "hook": "situation",
+   "metrics": {
+    "views": 162,
+    "avg_watch_s": 6.951,
+    "skip_rate": 49.0,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0
+   }
+  }
+ ]
+}

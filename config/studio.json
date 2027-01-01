@@ -1,0 +1,4 @@
+{"brand":"PitchLore","handle":"pitchlorefc","mode":"REVIEW","paused":false,"autopilot_approved":false,"timezone":"America/Los_Angeles","active_slots":["story"],
+ "slots":{"story":"11:30","intelligence":"15:30","experimental":"19:30"},"grace_minutes":150,"min_gap_minutes":180,
+ "publisher":"upload_post","upload_post_profile":"default","platforms":["instagram"],
+ "budget":{"monthly_usd":0,"actions_minutes_cap":1600,"upload_post_reserve":1},"artifact_retention_days":5}

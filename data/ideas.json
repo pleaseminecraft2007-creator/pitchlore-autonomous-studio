@@ -1,0 +1,219 @@
+{
+ "note": "Scores are editorial judgement, 0-10. Every premise except in_production came from general knowledge and MUST be sourced before scripting.",
+ "already_used": [
+  "Rogerio Ceni 129 goals goalkeeper",
+  "Barbados Grenada 1994 own goal",
+  "Kai off the ball run space",
+  "1-0 up 94:48 two attackers defending choice",
+  "Marble race physics",
+  "Mateo keeper gamble benched",
+  "Niko scout blind spot",
+  "Kai last trial academy"
+ ],
+ "ideas": [
+  {
+   "title": "The Goalkeeper Who Left His Goal",
+   "premise": "Jimmy Glass scores in stoppage time to keep Carlisle up, 1999",
+   "pillar": "story",
+   "kind": "true_story",
+   "status": "in_production",
+   "scores": {
+    "hook": 10,
+    "emotion": 10,
+    "curiosity": 9,
+    "visual": 10,
+    "originality": 7,
+    "relevance": 9,
+    "shareability": 9,
+    "evidence": 9
+   }
+  },
+  {
+   "title": "The Broken Neck Final",
+   "premise": "Bert Trautmann finishes the 1956 FA Cup final with a broken neck",
+   "pillar": "story",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 10,
+    "emotion": 10,
+    "curiosity": 9,
+    "visual": 8,
+    "originality": 6,
+    "relevance": 9,
+    "shareability": 9,
+    "evidence": 10
+   }
+  },
+  {
+   "title": "The Dog That Saved a Season",
+   "premise": "A police dog bites a Torquay player in 1987; the added time brings the goal that keeps them up",
+   "pillar": "story",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 10,
+    "emotion": 8,
+    "curiosity": 10,
+    "visual": 9,
+    "originality": 8,
+    "relevance": 8,
+    "shareability": 10,
+    "evidence": 8
+   }
+  },
+  {
+   "title": "The Team That Scored 149 Own Goals",
+   "premise": "AS Adema v SO l'Emyrne, 2002: a protest on the pitch",
+   "pillar": "experimental",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 10,
+    "emotion": 7,
+    "curiosity": 10,
+    "visual": 8,
+    "originality": 7,
+    "relevance": 9,
+    "shareability": 10,
+    "evidence": 9
+   }
+  },
+  {
+   "title": "The Keeper Nobody Told",
+   "premise": "Sam Bartram, alone in the fog in 1937 after the match was abandoned",
+   "pillar": "story",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 10,
+    "emotion": 9,
+    "curiosity": 10,
+    "visual": 10,
+    "originality": 8,
+    "relevance": 8,
+    "shareability": 10,
+    "evidence": 8
+   }
+  },
+  {
+   "title": "The Goal From the Wrong Half",
+   "premise": "Why a keeper off his line is a mathematical gift",
+   "pillar": "intelligence",
+   "kind": "fiction",
+   "status": "idea",
+   "scores": {
+    "hook": 8,
+    "emotion": 5,
+    "curiosity": 8,
+    "visual": 9,
+    "originality": 7,
+    "relevance": 9,
+    "shareability": 7,
+    "evidence": 7
+   }
+  },
+  {
+   "title": "The Striker in Goal",
+   "premise": "An outfield player has to face a penalty with no keeper left",
+   "pillar": "story",
+   "kind": "fiction",
+   "status": "idea",
+   "scores": {
+    "hook": 9,
+    "emotion": 9,
+    "curiosity": 8,
+    "visual": 9,
+    "originality": 8,
+    "relevance": 9,
+    "shareability": 8,
+    "evidence": 6
+   }
+  },
+  {
+   "title": "The World Cup Found by a Dog",
+   "premise": "Pickles finds the stolen Jules Rimet trophy, 1966",
+   "pillar": "experimental",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 9,
+    "visual": 8,
+    "originality": 5,
+    "relevance": 8,
+    "shareability": 9,
+    "evidence": 10
+   }
+  },
+  {
+   "title": "The Water-Bottle Notes",
+   "premise": "Keepers who read penalty notes off a bottle mid-shootout",
+   "pillar": "intelligence",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 9,
+    "emotion": 7,
+    "curiosity": 9,
+    "visual": 8,
+    "originality": 6,
+    "relevance": 10,
+    "shareability": 9,
+    "evidence": 8
+   }
+  },
+  {
+   "title": "The Panenka Gamble",
+   "premise": "How one chip in the Euro 1976 final changed penalties",
+   "pillar": "intelligence",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "visual": 9,
+    "originality": 5,
+    "relevance": 10,
+    "shareability": 8,
+    "evidence": 10
+   }
+  },
+  {
+   "title": "The Defender Who Never Tackles",
+   "premise": "Why the best defenders slow down instead of diving in",
+   "pillar": "intelligence",
+   "kind": "fiction",
+   "status": "idea",
+   "scores": {
+    "hook": 8,
+    "emotion": 5,
+    "curiosity": 8,
+    "visual": 9,
+    "originality": 7,
+    "relevance": 10,
+    "shareability": 7,
+    "evidence": 7
+   }
+  },
+  {
+   "title": "The Captain's Coin",
+   "premise": "A 1968 Euros semi-final is settled by a coin toss",
+   "pillar": "experimental",
+   "kind": "true_story",
+   "status": "idea",
+   "scores": {
+    "hook": 9,
+    "emotion": 8,
+    "curiosity": 10,
+    "visual": 8,
+    "originality": 7,
+    "relevance": 9,
+    "shareability": 10,
+    "evidence": 10
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "week_of": "2027-01-04",
+ "status": "proposed: one production slot a day; nothing beyond day 1 is made yet",
+ "days": [
+  {
+   "day": "Mon",
+   "title": "The Goalkeeper Who Left His Goal",
+   "pillar": "story"
+  },
+  {
+   "day": "Tue",
+   "title": "The Keeper Nobody Told",
+   "pillar": "story"
+  },
+  {
+   "day": "Wed",
+   "title": "The Water-Bottle Notes",
+   "pillar": "intelligence"
+  },
+  {
+   "day": "Thu",
+   "title": "The Dog That Saved a Season",
+   "pillar": "story"
+  },
+  {
+   "day": "Fri",
+   "title": "The Captain's Coin",
+   "pillar": "experimental"
+  },
+  {
+   "day": "Sat",
+   "title": "The Broken Neck Final",
+   "pillar": "story"
+  },
+  {
+   "day": "Sun",
+   "title": "The Panenka Gamble",
+   "pillar": "intelligence"
+  }
+ ]
+}
