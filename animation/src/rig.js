@@ -152,6 +152,9 @@ export function buildBody(ch) {
   if (ch.beard) { const bg = headGeo(56, d => { const ax = Math.abs(d.x); const top = ax > .55 ? -.05 + (ax - .55) * .5 : -.36; const mouth = Math.hypot(d.x / .5, (d.y + .5) / .17) < 1 && d.z > .3; return d.z > -.2 && d.y < top && !mouth ? 1.035 : .9; }); bg.translate(0, hc, 0); g.push(finish(bg, ch.hairColor, () => [[B.head, 1]])); }
   if (ch.headphones) { for (const s of [-1, 1]) g.push(ell(s * .1, nkY - .01, .075, .038, .05, .03, ch.headphones, B.chest, 14, [0, s * .6, 0])); const tg = new THREE.TorusGeometry(.105, .016, 8, 24, Math.PI * 1.25); tg.rotateX(-Math.PI / 2 + .25); tg.rotateY(Math.PI * 1.125 + Math.PI / 2 * 0); tg.translate(0, nkY - .005, .0); g.push(finish(tg, '#f4efe6', () => [[B.chest, 1]])); }
   if (ch.scarf) { const tg = new THREE.TorusGeometry(.082, .036, 10, 24); tg.rotateX(Math.PI / 2); tg.translate(0, nkY - .035, .005); g.push(finish(tg, ch.scarf[0], () => [[B.chest, 1]])); for (const sx of [-1, 1]) { const R2 = [], L = sx > 0 ? 7 : 5; for (let i = 0; i <= L; i++) { const y = nkY - .03 - i * .04, z = .1 + .034 * ss(0, 2, i), w = .036, e2 = { c: [sx * (.05 + .004 * i), y, z], a: w, b: .013 }; if (i) R2.push({ ...e2, col: ch.scarf[(i - 1) % 2] }); R2.push({ ...e2, a: i === 0 || i === L ? .03 : w, col: ch.scarf[i % 2] }); } CL = (x, y) => .5 * ss(nkY - .1, nkY - .3, y); g.push(tube(R2, 12, 'y', () => [[B.chest, 1]], .7)); CL = null; } }
+  if (ch.tash) for (const s of [-1, 1]) g.push(ell(s * D.R * .17, hc - D.R * .3, D.R * 1.0, D.R * .2, D.R * .075, D.R * .09, ch.tash, B.head, 12, [0, 0, s * -.28], .6));
+  if (ch.flatcap) { const R = D.R, cg = headGeo(40, d => d.y > .36 ? 1.1 : .9); cg.translate(0, hc, 0); g.push(finish(cg, ch.flatcap, () => [[B.head, 1]])); g.push(ell(0, hc + R * .72, R * .12, R * 1.02, R * .42, R * 1.1, ch.flatcap, B.head, 22, [.16, 0, 0])); g.push(ell(0, hc + R * .43, R * .78, R * .72, R * .075, R * .52, C(ch.flatcap).multiplyScalar(.82), B.head, 18, [.2, 0, 0])); }
+  if (ch.helmet) { const R = D.R, cg = headGeo(40, d => d.y > .34 ? 1.12 : .9); cg.translate(0, hc, 0); g.push(finish(cg, ch.helmet, () => [[B.head, 1]])); g.push(ell(0, hc + R * .78, -.005, R * .92, R * .95, R * .96, ch.helmet, B.head, 22)); g.push(ell(0, hc + R * .4, .02, R * 1.2, R * .07, R * 1.32, ch.helmet, B.head, 22)); g.push(ell(0, hc + R * 1.72, -.005, R * .12, R * .12, R * .12, '#cfd6e2', B.head, 10)); g.push(ell(0, hc + R * .86, R * .93, R * .26, R * .3, R * .08, '#cfd6e2', B.head, 14)); }
   if (ch.cap) { const cg = headGeo(40, d => d.y > .3 ? 1.12 : .9); cg.translate(0, hc, 0); g.push(finish(cg, ch.cap, () => [[B.head, 1]])); g.push(ell(0, hc + .075, .2, .11, .012, .1, ch.cap, B.head, 14, [.12, 0, 0])); }
   const m = mergeGeometries(g.map(x => x.index ? x : x), false); return { geo: m, headC: hc, dims: { hY, spY, chY, nkY, hdY, shY } };
 }
@@ -184,7 +187,7 @@ export class Character {
     if (ch.kit.number) patch(.25, .27, .045, true, numberTex(ch.kit.number, ch.kit.numColor || '#fff', ch.kit.name)); if (ch.kit.front) patch(.085, .085, .13, false, numberTex(ch.kit.front, ch.kit.numColor || '#fff'), .085);
     this.root.traverse(o => { o.userData.char = this; });
   }
-  drawFace(f) { drawFace(this.cv, f, this.ch); this.ftex.needsUpdate = true; }
+  drawFace(f) { drawFace(this.cv, f, this.ch); if (this.ch.metal) { const x = this.cv.getContext('2d'); x.save(); x.globalCompositeOperation = 'source-atop'; x.globalAlpha = .9; x.fillStyle = this.ch.metal; x.fillRect(0, 0, this.cv.width, this.cv.height); x.restore(); } this.ftex.needsUpdate = true; }
   // apply a pose (see pose.js for channels)
   apply(P) {
     const b = this.b, E = (o, x, y, z, or = 'YXZ') => o.quaternion.setFromEuler(new THREE.Euler(x, y, z, or));

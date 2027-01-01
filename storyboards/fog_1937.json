@@ -1,0 +1,4497 @@
+{
+ "id": "fog_1937",
+ "title": "The Keeper Nobody Told",
+ "kind": "true_story",
+ "fps": 30,
+ "voice": {
+  "id": "am_fenrir",
+  "lang": "en-us",
+  "speed": 1.04
+ },
+ "lead_in": 0.1,
+ "tail": 0.45,
+ "world": {
+  "sky": [
+   "#aebccb",
+   "#cfd6dc"
+  ],
+  "sun": "#fff1da",
+  "sunI": 1.7,
+  "hemiI": 1.9,
+  "fog": "#c6cfd8",
+  "sunPos": [
+   10,
+   40,
+   34
+  ],
+  "fogKeys": [
+   [
+    0,
+    30,
+    140
+   ]
+  ],
+  "crowd": [
+   "#4a4f63",
+   "#6b5644",
+   "#2f5fd0",
+   "#c8252c",
+   "#8a7a64",
+   "#3a3a48",
+   "#d9c9a8",
+   "#5a6472"
+  ]
+ },
+ "label": "True story · animated reconstruction, not likenesses",
+ "music": {
+  "goal_cue": "8.4",
+  "calm_cue": "12.0-0.1"
+ },
+ "sources": [
+  {
+   "claim": "AP report printed 27 December 1937: all players but Bartram left; a searching party found him about 15 minutes later. Autobiography: abandoned at 61 minutes, 1-1; stopped once and restarted; he thought Charlton were on top; paced his line; a policeman told him; teammates out of the bath, dressed and laughing. The famous photo is NOT him (Jack Kelsey, 1954), so it is not used",
+   "url": "https://www.snopes.com/fact-check/goalkeeper-lost-in-fog/"
+  },
+  {
+   "claim": "Montreal Gazette, 27 December 1937: he did not know the game was called off and a search party was sent to bring him in; 61st minute; 1-1",
+   "url": "https://nowiknow.com/?p=11419"
+  },
+  {
+   "claim": "Club history: fog, abandoned at 1-1; presents the 15 minutes and the policeman as Bartram's own account",
+   "url": "https://www.cafc.co.uk/news/view/5e01ce42c5b77/history-a-look-at-charltons-christmas-day-clashes"
+  },
+  {
+   "claim": "Statue outside The Valley, unveiled in the 2005 centenary year",
+   "url": "https://www.charltonafc.com/news/tribute-anthony-hawken"
+  },
+  {
+   "claim": "Statue plaque: 623 appearances, 1934-1956",
+   "url": "https://londonremembers.com/memorials/sam-bartram"
+  }
+ ],
+ "dramatised": [
+  "camera angles, gestures, exact positions and the look of the dressing room and statue",
+  "kits, faces and hairstyles are original, not likenesses",
+  "his happy thought is a paraphrase of his autobiography",
+  "the policeman comes from Bartram's own account; newspapers said a search party. Both are in the script"
+ ],
+ "meta": {
+  "caption": "The match was over. Nobody told the goalkeeper. 🌫️🧤\n\nChristmas Day 1937, Chelsea v Charlton Athletic at Stamford Bridge. Fog ends the game after 61 minutes at 1-1, and Sam Bartram stays in his goal for about 15 more, sure his team must be attacking. In his own telling a policeman found him. Newspapers that week said it was a search party.\n\nWho in your team would still be standing there? 👇\n\nSources: Associated Press and Montreal Gazette (27 Dec 1937), Bartram's autobiography, Charlton Athletic",
+  "hashtags": [
+   "#FootballHistory",
+   "#Goalkeeper",
+   "#CharltonAthletic",
+   "#FootballStories",
+   "#PitchLore"
+  ],
+  "cover_time": 1.5,
+  "cover_y": 1190,
+  "cover_text": [
+   "THE KEEPER",
+   "NOBODY TOLD"
+  ]
+ },
+ "script": [
+  {
+   "text": "This goalkeeper is guarding his goal. But the match ended fifteen minutes ago.",
+   "emph": [
+    "guarding",
+    "ended",
+    "fifteen"
+   ]
+  },
+  {
+   "text": "Christmas Day, 1937. Chelsea against Charlton. One-one.",
+   "emph": [
+    "Christmas",
+    "1937."
+   ],
+   "say": "Christmas Day, nineteen thirty-seven. Chelsea against Charlton. One-one."
+  },
+  {
+   "text": "Then the fog rolls in. The ref stops play... then starts it again.",
+   "emph": [
+    "fog",
+    "stops"
+   ]
+  },
+  {
+   "text": "But it comes back. Thicker.",
+   "speed": 0.95,
+   "emph": [
+    "Thicker."
+   ]
+  },
+  {
+   "text": "Sam Bartram sees fewer and fewer players. And he thinks... brilliant. We must be attacking.",
+   "emph": [
+    "fewer",
+    "brilliant.",
+    "attacking."
+   ]
+  },
+  {
+   "text": "Except there's no attack. The game's been called off.",
+   "pause": 0.25,
+   "emph": [
+    "no",
+    "off."
+   ]
+  },
+  {
+   "text": "So he waits. He paces his line. Nobody comes.",
+   "speed": 0.93,
+   "pause": 0.2,
+   "emph": [
+    "waits.",
+    "Nobody"
+   ]
+  },
+  {
+   "text": "Then... a shape. Coming straight at him.",
+   "pause": 0.35,
+   "emph": [
+    "shape.",
+    "straight"
+   ]
+  },
+  {
+   "text": "It's not a striker. It's a policeman.",
+   "speed": 0.98,
+   "gain": 1.08,
+   "emph": [
+    "striker.",
+    "policeman."
+   ]
+  },
+  {
+   "text": "He says the game stopped a quarter of an hour ago.",
+   "emph": [
+    "quarter",
+    "hour"
+   ]
+  },
+  {
+   "text": "One paper said it took a search party to find him.",
+   "emph": [
+    "search",
+    "party"
+   ]
+  },
+  {
+   "text": "In the dressing room, his teammates are already washed and dressed. And crying with laughter.",
+   "speed": 1.03,
+   "emph": [
+    "washed",
+    "dressed.",
+    "laughter."
+   ]
+  },
+  {
+   "text": "But Charlton never forgot him again. His statue stands outside their ground.",
+   "speed": 0.94,
+   "pause": 0.35,
+   "emph": [
+    "never",
+    "statue"
+   ]
+  },
+  {
+   "text": "So... who in your team would still be standing there?",
+   "emph": [
+    "your",
+    "still"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "cue": "0.0-0.1",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -47.9,
+       0.95,
+       1.5
+      ],
+      [
+       -51.1,
+       1.25,
+       0
+      ],
+      40,
+      -3
+     ],
+     [
+      2.2,
+      [
+       -48.6,
+       1.1,
+       1.0
+      ],
+      [
+       -51.1,
+       1.4,
+       0
+      ],
+      38,
+      1
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 80,
+     "expr": "determined",
+     "acts": [
+      [
+       -1,
+       "ready"
+      ]
+     ],
+     "look": [
+      [
+       0,
+       [
+        -30,
+        1,
+        8
+       ]
+      ],
+      [
+       0.9,
+       [
+        -30,
+        1,
+        -9
+       ]
+      ],
+      [
+       1.7,
+       [
+        -40,
+        1.4,
+        1
+       ]
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     2.5,
+     24
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -51,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 12
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "sfx": [
+    [
+     0,
+     "boom",
+     0.7
+    ],
+    [
+     0,
+     "wind",
+     0.6
+    ],
+    [
+     0.7,
+     "heart",
+     0.5
+    ],
+    [
+     1.5,
+     "heart",
+     0.5
+    ]
+   ]
+  },
+  {
+   "cue": "0.6-0.08",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -40.5,
+       4.6,
+       7.5
+      ],
+      [
+       -51.1,
+       0.9,
+       0
+      ],
+      40,
+      3
+     ],
+     [
+      2.8,
+      [
+       -35,
+       7.4,
+       10.5
+      ],
+      [
+       -50,
+       0.6,
+       0
+      ],
+      42,
+      0
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 90,
+     "expr": "determined",
+     "acts": [
+      [
+       -1,
+       "ready"
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     6,
+     29
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -46,
+     3
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 18,
+    "o": 0.5
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "stamp": {
+    "t": "@0.9-0.05",
+    "text": "MATCH OVER",
+    "color": "#ff4b3e",
+    "size": 128,
+    "y": 0.24
+   },
+   "sfx": [
+    [
+     "@0.9-0.05",
+     "stamp",
+     0.9
+    ],
+    [
+     0,
+     "wind",
+     0.5
+    ]
+   ],
+   "shakes": [
+    [
+     "@0.9-0.05",
+     0.06
+    ]
+   ]
+  },
+  {
+   "cue": "1.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       6,
+       1.0,
+       9.5
+      ],
+      [
+       0,
+       1.1,
+       0
+      ],
+      42,
+      -3
+     ],
+     [
+      1.8,
+      [
+       4.5,
+       1.3,
+       8.2
+      ],
+      [
+       1.2,
+       1.15,
+       0
+      ],
+      42,
+      1
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "c1",
+     "char": "cafc1",
+     "path": [
+      [
+       0,
+       -2.6,
+       0.2
+      ],
+      [
+       1.8,
+       4.6,
+       0.8
+      ]
+     ],
+     "expr": "effort"
+    },
+    {
+     "id": "b1",
+     "char": "che1",
+     "path": [
+      [
+       0,
+       -4.4,
+       1.3
+      ],
+      [
+       1.8,
+       3.2,
+       1.9
+      ]
+     ],
+     "expr": "effort"
+    },
+    {
+     "id": "b2",
+     "char": "che2",
+     "path": [
+      [
+       0,
+       4,
+       -4.2
+      ],
+      [
+       1.8,
+       7.2,
+       -1.4
+      ]
+     ],
+     "expr": "determined"
+    },
+    {
+     "id": "c2",
+     "char": "cafc2",
+     "path": [
+      [
+       0,
+       -3,
+       -5
+      ],
+      [
+       1.8,
+       4,
+       -5.5
+      ]
+     ],
+     "expr": "effort"
+    }
+   ],
+   "ball": [
+    [
+     0,
+     [
+      -1.7,
+      0.12,
+      0.55
+     ],
+     "roll"
+    ],
+    [
+     0.55,
+     [
+      0.8,
+      0.12,
+      0.7
+     ],
+     "roll"
+    ],
+    [
+     1.15,
+     [
+      3.3,
+      0.12,
+      0.9
+     ],
+     "roll"
+    ],
+    [
+     2.3,
+     [
+      7,
+      0.12,
+      1.2
+     ],
+     "lin"
+    ]
+   ],
+   "hud": {
+    "home": "CHELSEA",
+    "away": "CHARLTON",
+    "score": "1–1",
+    "hc": "#2f5fd0",
+    "ac": "#c8252c",
+    "clock": "61'",
+    "keep": 1
+   },
+   "labels": [
+    {
+     "t": 0.05,
+     "text": "CHRISTMAS DAY 1937",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 96,
+     "bg": "#c8252c",
+     "fg": "#fff"
+    }
+   ],
+   "fog": [
+    [
+     0,
+     26,
+     130
+    ]
+   ],
+   "crowd": 0.45,
+   "steps": [
+    0,
+    1.7,
+    0.26,
+    0.4
+   ],
+   "sfx": [
+    [
+     0,
+     "cheer",
+     0.45
+    ],
+    [
+     0.55,
+     "kick",
+     0.5
+    ]
+   ],
+   "in": "flash"
+  },
+  {
+   "cue": "1.3-0.05",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       1.2,
+       0.7,
+       5.4
+      ],
+      [
+       0,
+       1.0,
+       0
+      ],
+      42,
+      3
+     ],
+     [
+      1.9,
+      [
+       0.3,
+       0.85,
+       4.6
+      ],
+      [
+       0.3,
+       1.15,
+       0
+      ],
+      40,
+      -1
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "c3",
+     "char": "cafc3",
+     "at": [
+      0.75,
+      0
+     ],
+     "face": -70,
+     "expr": "effort",
+     "acts": [
+      [
+       0.95,
+       "kick"
+      ]
+     ],
+     "look": "ball"
+    },
+    {
+     "id": "b2",
+     "char": "che2",
+     "path": [
+      [
+       0,
+       -4.4,
+       0.5
+      ],
+      [
+       1.4,
+       -1.1,
+       0.15
+      ],
+      [
+       1.7,
+       -0.85,
+       0.12
+      ],
+      [
+       3,
+       -0.85,
+       0.12
+      ]
+     ],
+     "face": 80,
+     "expr": "effort",
+     "acts": [
+      [
+       1.05,
+       "tackle"
+      ]
+     ],
+     "look": "ball"
+    },
+    {
+     "id": "c4",
+     "char": "cafc4",
+     "path": [
+      [
+       0,
+       3.6,
+       -3.5
+      ],
+      [
+       1.9,
+       0.5,
+       -4.5
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "char": "che1",
+     "path": [
+      [
+       0,
+       -3,
+       -4.5
+      ],
+      [
+       1.9,
+       0.5,
+       -5.8
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     [
+      0.35,
+      0.12,
+      0.1
+     ],
+     "hold"
+    ],
+    [
+     1.35,
+     "c3.rfoot",
+     "curl"
+    ],
+    [
+     2.2,
+     [
+      -7,
+      0.2,
+      3
+     ],
+     "lin"
+    ]
+   ],
+   "hud": {
+    "home": "CHELSEA",
+    "away": "CHARLTON",
+    "score": "1–1",
+    "hc": "#2f5fd0",
+    "ac": "#c8252c",
+    "clock": "61'",
+    "keep": 1
+   },
+   "fog": [
+    [
+     0,
+     24,
+     115
+    ]
+   ],
+   "crowd": 0.4,
+   "fx": [
+    {
+     "type": "grass",
+     "t": 1.35,
+     "pos": [
+      0.2,
+      0.1,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     1.35,
+     "kick",
+     0.9
+    ]
+   ]
+  },
+  {
+   "cue": "2.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -53.35,
+       1.85,
+       0.62
+      ],
+      [
+       -30,
+       1.0,
+       -1.7
+      ],
+      50
+     ],
+     [
+      1.8,
+      [
+       -53.1,
+       1.8,
+       0.55
+      ],
+      [
+       -30,
+       1.2,
+       -1.7
+      ],
+      48
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 90,
+     "acts": [
+      [
+       0.5,
+       "peer"
+      ]
+     ]
+    },
+    {
+     "id": "c1",
+     "char": "cafc1",
+     "path": [
+      [
+       0,
+       -33,
+       5
+      ],
+      [
+       2,
+       -28,
+       3
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "char": "cafc2",
+     "path": [
+      [
+       0,
+       -36,
+       -6
+      ],
+      [
+       2,
+       -31,
+       -5
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "char": "che1",
+     "path": [
+      [
+       0,
+       -31,
+       -1
+      ],
+      [
+       2,
+       -33,
+       1
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     20,
+     105
+    ],
+    [
+     1.7,
+     8,
+     34
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -28,
+     0
+    ],
+    "size": [
+     16,
+     16
+    ],
+    "n": 18,
+    "speed": -0.05,
+    "o": 0.75,
+    "h": 2.6
+   },
+   "crowd": 0.25,
+   "sfx": [
+    [
+     0,
+     "wind",
+     1
+    ]
+   ]
+  },
+  {
+   "cue": "2.5-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       2.2,
+       1.45,
+       2.6
+      ],
+      [
+       0,
+       1.5,
+       0
+      ],
+      40,
+      -2
+     ],
+     [
+      1.1,
+      [
+       1.9,
+       1.5,
+       2.2
+      ],
+      [
+       0,
+       1.55,
+       0
+      ],
+      38
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "ref",
+     "char": "ref",
+     "at": [
+      0,
+      0
+     ],
+     "face": 38,
+     "expr": "worried",
+     "acts": [
+      [
+       -0.15,
+       "whistle"
+      ]
+     ],
+     "look": "cam"
+    },
+    {
+     "id": "b1",
+     "char": "che1",
+     "at": [
+      -2.2,
+      -2.6
+     ],
+     "face": 30,
+     "acts": [
+      [
+       -1,
+       "shrug",
+       {
+        "rate": 0.7
+       }
+      ]
+     ],
+     "expr": "worried"
+    },
+    {
+     "id": "c1",
+     "char": "cafc1",
+     "at": [
+      2.0,
+      -3.2
+     ],
+     "face": 10,
+     "expr": "worried"
+    }
+   ],
+   "labels": [
+    {
+     "t": 0.15,
+     "text": "STOPPED",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 124,
+     "bg": "#ff3b30",
+     "fg": "#fff",
+     "rot": -3
+    }
+   ],
+   "fog": [
+    [
+     0,
+     4,
+     26
+    ]
+   ],
+   "puffs": {
+    "at": [
+     0,
+     -2
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 12
+   },
+   "crowd": 0.05,
+   "sfx": [
+    [
+     0.1,
+     "whistle",
+     0.55
+    ]
+   ]
+  },
+  {
+   "cue": "2.9-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -4.4,
+       0.75,
+       3.6
+      ],
+      [
+       0,
+       1.1,
+       0
+      ],
+      42,
+      3
+     ],
+     [
+      1.5,
+      [
+       -3.6,
+       0.95,
+       4.4
+      ],
+      [
+       1.4,
+       1.1,
+       0
+      ],
+      42
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "c1",
+     "char": "cafc1",
+     "path": [
+      [
+       0,
+       -1.4,
+       0.4
+      ],
+      [
+       1.5,
+       4.2,
+       -0.6
+      ]
+     ],
+     "expr": "determined"
+    },
+    {
+     "id": "b1",
+     "char": "che1",
+     "path": [
+      [
+       0,
+       0.8,
+       -2.2
+      ],
+      [
+       1.5,
+       5,
+       -1.6
+      ]
+     ],
+     "expr": "effort"
+    },
+    {
+     "id": "ref",
+     "char": "ref",
+     "at": [
+      2.3,
+      -4.2
+     ],
+     "face": -40,
+     "acts": [
+      [
+       0,
+       "point"
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     [
+      -0.6,
+      0.12,
+      0.7
+     ],
+     "roll"
+    ],
+    [
+     1.5,
+     [
+      5.2,
+      0.12,
+      -0.2
+     ],
+     "lin"
+    ]
+   ],
+   "labels": [
+    {
+     "t": 0.1,
+     "text": "PLAY ON",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 124,
+     "bg": "#33b25e",
+     "fg": "#fff",
+     "rot": 3
+    }
+   ],
+   "fog": [
+    [
+     0,
+     6,
+     40
+    ],
+    [
+     1.1,
+     16,
+     90
+    ]
+   ],
+   "crowd": 0.3,
+   "steps": [
+    0,
+    1.3,
+    0.27,
+    0.35
+   ],
+   "sfx": [
+    [
+     0,
+     "kick",
+     0.6
+    ],
+    [
+     0.1,
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "cue": "3.0-0.05",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -48.6,
+       1.5,
+       -1.3
+      ],
+      [
+       -51.1,
+       1.55,
+       0
+      ],
+      40
+     ],
+     [
+      1.9,
+      [
+       -49.3,
+       1.62,
+       -0.75
+      ],
+      [
+       -51.1,
+       1.68,
+       0
+      ],
+      36,
+      -2
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 112,
+     "expr": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.9,
+       "worried"
+      ]
+     ],
+     "look": [
+      [
+       0,
+       [
+        -20,
+        2,
+        -2
+       ]
+      ],
+      [
+       1.1,
+       [
+        -44,
+        2.3,
+        3
+       ]
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     9,
+     46
+    ],
+    [
+     1.7,
+     1.4,
+     11
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -52.5,
+     0
+    ],
+    "size": [
+     6,
+     7
+    ],
+    "n": 16,
+    "speed": 0.05,
+    "o": 0.8
+   },
+   "crowd": 0.03,
+   "palette": "empty",
+   "sfx": [
+    [
+     0,
+     "wind",
+     1
+    ],
+    [
+     "@3.4",
+     "slow",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "4.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -53.35,
+       1.85,
+       -0.62
+      ],
+      [
+       -44,
+       1.1,
+       0.5
+      ],
+      48
+     ],
+     [
+      2.7,
+      [
+       -53.1,
+       1.8,
+       -0.55
+      ],
+      [
+       -44,
+       1.1,
+       0.5
+      ],
+      46
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 90,
+     "acts": [
+      [
+       -1,
+       "ready"
+      ]
+     ]
+    },
+    {
+     "id": "c1",
+     "char": "cafc1",
+     "path": [
+      [
+       0,
+       -43.5,
+       -1.5
+      ],
+      [
+       2.6,
+       -34.5,
+       -2.6
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "char": "cafc2",
+     "path": [
+      [
+       0,
+       -41,
+       -0.3
+      ],
+      [
+       2.6,
+       -34,
+       -0.5
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "char": "cafc3",
+     "path": [
+      [
+       0,
+       -44.9,
+       -0.7
+      ],
+      [
+       2.6,
+       -36.5,
+       -1.4
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "t": 0.1,
+     "text": "SAM BARTRAM",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 100,
+     "bg": "#2f9a5e",
+     "fg": "#fff"
+    }
+   ],
+   "fog": [
+    [
+     0,
+     5,
+     32
+    ],
+    [
+     2.5,
+     2.5,
+     18
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -42,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 12,
+    "o": 0.7
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "sfx": [
+    [
+     0,
+     "wind",
+     0.7
+    ]
+   ]
+  },
+  {
+   "cue": "4.7-0.05",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -49.0,
+       1.35,
+       1.25
+      ],
+      [
+       -51.1,
+       1.62,
+       0
+      ],
+      38,
+      2
+     ],
+     [
+      1.5,
+      [
+       -49.35,
+       1.5,
+       0.95
+      ],
+      [
+       -51.1,
+       1.7,
+       0
+      ],
+      36,
+      0
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 62,
+     "expr": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       "@4.10-0.05",
+       "smile"
+      ]
+     ],
+     "look": [
+      [
+       0,
+       [
+        -30,
+        1.5,
+        -4
+       ]
+      ],
+      [
+       "@4.10",
+       "cam"
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     1.5,
+     15
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -53,
+     -1
+    ],
+    "size": [
+     6,
+     6
+    ],
+    "n": 12
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "sfx": [
+    [
+     "@4.10-0.05",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "cue": "4.11-0.04",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -47.6,
+       0.7,
+       -1.9
+      ],
+      [
+       -51.1,
+       1.25,
+       0
+      ],
+      42,
+      -3
+     ],
+     [
+      1.4,
+      [
+       -48.1,
+       0.8,
+       -1.5
+      ],
+      [
+       -51.1,
+       1.35,
+       0
+      ],
+      42,
+      2
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 100,
+     "expr": "joy",
+     "acts": [
+      [
+       0,
+       "fist"
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     2.5,
+     24
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -52,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 10
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "sfx": [
+    [
+     0.3,
+     "clap",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "5.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -46.1,
+       1.62,
+       2.0
+      ],
+      [
+       -48.2,
+       1.42,
+       0.74
+      ],
+      40
+     ],
+     [
+      1.7,
+      [
+       -46.25,
+       1.6,
+       1.9
+      ],
+      [
+       -48.2,
+       1.45,
+       0.72
+      ],
+      39
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "jax",
+     "char": "jax",
+     "at": [
+      -48.1,
+      1.08
+     ],
+     "face": 62,
+     "expr": [
+      [
+       0,
+       "smirk"
+      ],
+      [
+       0.8,
+       "smile"
+      ]
+     ],
+     "acts": [
+      [
+       -2,
+       "talk"
+      ]
+     ],
+     "look": "cam",
+     "speak": true
+    },
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      -2.0
+     ],
+     "face": 80,
+     "expr": "determined",
+     "acts": [
+      [
+       -1,
+       "ready"
+      ]
+     ],
+     "look": [
+      [
+       0,
+       [
+        -35,
+        1,
+        -8
+       ]
+      ],
+      [
+       0.9,
+       [
+        -35,
+        1,
+        -2
+       ]
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     3,
+     22
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -52,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 10
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "sfx": [
+    [
+     0,
+     "pop",
+     0.5
+    ]
+   ],
+   "in": "punch"
+  },
+  {
+   "cue": "5.4-0.05",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       4.6,
+       1.1,
+       7.8
+      ],
+      [
+       0,
+       1.1,
+       0
+      ],
+      42,
+      2
+     ],
+     [
+      1.9,
+      [
+       4.0,
+       1.4,
+       7.0
+      ],
+      [
+       0,
+       1.15,
+       0.5
+      ],
+      42
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "ref",
+     "char": "ref",
+     "path": [
+      [
+       0,
+       0.6,
+       2
+      ],
+      [
+       2,
+       -0.3,
+       4.2
+      ]
+     ],
+     "look": "cam"
+    },
+    {
+     "id": "c1",
+     "char": "cafc1",
+     "path": [
+      [
+       0,
+       -1.3,
+       0.6
+      ],
+      [
+       2,
+       -2.1,
+       3
+      ]
+     ],
+     "acts": [
+      [
+       -1,
+       "dejected"
+      ]
+     ]
+    },
+    {
+     "id": "b1",
+     "char": "che1",
+     "path": [
+      [
+       0,
+       2.1,
+       0.2
+      ],
+      [
+       2,
+       1.4,
+       2.5
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "char": "cafc2",
+     "path": [
+      [
+       0,
+       0.2,
+       -1.6
+      ],
+      [
+       2,
+       -0.5,
+       0.8
+      ]
+     ]
+    },
+    {
+     "id": "b2",
+     "char": "che2",
+     "path": [
+      [
+       0,
+       -2.6,
+       -2
+      ],
+      [
+       2,
+       -3.2,
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "char": "cafc3",
+     "path": [
+      [
+       0,
+       2.9,
+       -2.6
+      ],
+      [
+       2,
+       2.1,
+       -0.2
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": "@5.7-0.05",
+    "text": "CALLED OFF",
+    "color": "#ff4b3e",
+    "size": 124,
+    "y": 0.24
+   },
+   "fog": [
+    [
+     0,
+     3,
+     20
+    ]
+   ],
+   "puffs": {
+    "at": [
+     0,
+     -3
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 14
+   },
+   "palette": "empty",
+   "crowd": 0.02,
+   "steps": [
+    0,
+    1.8,
+    0.3,
+    0.25
+   ],
+   "sfx": [
+    [
+     "@5.7-0.05",
+     "stamp",
+     0.9
+    ]
+   ]
+  },
+  {
+   "cue": "6.0-0.1",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -45.6,
+       1.25,
+       0
+      ],
+      [
+       -51.1,
+       1.2,
+       0
+      ],
+      40
+     ],
+     [
+      1.2,
+      [
+       -46.2,
+       1.25,
+       0
+      ],
+      [
+       -51.1,
+       1.2,
+       0
+      ],
+      40
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 90,
+     "expr": "determined",
+     "acts": [
+      [
+       -1,
+       "ready"
+      ]
+     ],
+     "look": [
+      [
+       0,
+       [
+        -40,
+        1,
+        5
+       ]
+      ],
+      [
+       0.55,
+       [
+        -40,
+        1,
+        -5
+       ]
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     2.5,
+     24
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -51,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 12
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "sfx": [
+    [
+     0,
+     "tick",
+     0.6
+    ],
+    [
+     0.5,
+     "tick",
+     0.6
+    ],
+    [
+     1,
+     "tick",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "6.3-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -46.2,
+       1.1,
+       0.7
+      ],
+      [
+       -51.1,
+       1.1,
+       0.1
+      ],
+      44
+     ],
+     [
+      2.1,
+      [
+       -46.2,
+       1.1,
+       -0.6
+      ],
+      [
+       -51.1,
+       1.1,
+       -0.1
+      ],
+      44
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "path": [
+      [
+       0,
+       -51.1,
+       1.0
+      ],
+      [
+       1.9,
+       -51.1,
+       -1.3
+      ]
+     ],
+     "expr": "neutral",
+     "acts": [
+      [
+       -1,
+       "peer",
+       {
+        "end": 0.5
+       }
+      ]
+     ],
+     "look": [
+      [
+       0,
+       [
+        -40,
+        1.4,
+        0
+       ]
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     2.5,
+     24
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -51,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 12
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "steps": [
+    0,
+    1.7,
+    0.5,
+    0.5
+   ],
+   "sfx": [
+    [
+     0,
+     "tick",
+     0.6
+    ],
+    [
+     0.5,
+     "tick",
+     0.6
+    ],
+    [
+     1,
+     "tick",
+     0.6
+    ],
+    [
+     1.5,
+     "tick",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "6.7-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -33,
+       9.5,
+       11
+      ],
+      [
+       -49,
+       0.4,
+       0
+      ],
+      40,
+      0
+     ],
+     [
+      1.7,
+      [
+       -30,
+       11.5,
+       13
+      ],
+      [
+       -48,
+       0.4,
+       0
+      ],
+      40,
+      0
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 90,
+     "acts": [
+      [
+       -1,
+       "armsWide",
+       {
+        "end": 0.8
+       }
+      ]
+     ],
+     "expr": "worried"
+    }
+   ],
+   "fog": [
+    [
+     0,
+     11,
+     40
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -42,
+     3
+    ],
+    "size": [
+     14,
+     12
+    ],
+    "n": 18,
+    "o": 0.45
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "sfx": [
+    [
+     0,
+     "wind",
+     1
+    ]
+   ]
+  },
+  {
+   "cue": "7.0-0.2",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -52.5,
+       1.8,
+       0.75
+      ],
+      [
+       -40,
+       1.3,
+       0.45
+      ],
+      42
+     ],
+     [
+      1.5,
+      [
+       -52.35,
+       1.75,
+       0.7
+      ],
+      [
+       -40,
+       1.3,
+       0.45
+      ],
+      40
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -50.3,
+      0.32
+     ],
+     "face": 90,
+     "acts": [
+      [
+       -1,
+       "ready"
+      ]
+     ]
+    },
+    {
+     "id": "pc",
+     "char": "bobby",
+     "path": [
+      [
+       0,
+       -38.2,
+       0.7
+      ],
+      [
+       1.6,
+       -40.6,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "fog": [
+    [
+     0,
+     1.5,
+     18
+    ],
+    [
+     1.5,
+     1.5,
+     16
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -43,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 8,
+    "o": 0.5
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "steps": [
+    0.2,
+    1.4,
+    0.5,
+    0.4
+   ],
+   "sfx": [
+    [
+     0,
+     "slow",
+     0.7
+    ],
+    [
+     0.4,
+     "heart",
+     0.9
+    ],
+    [
+     1.1,
+     "heart",
+     1
+    ]
+   ]
+  },
+  {
+   "cue": "7.3-0.05",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -47.9,
+       0.6,
+       0.95
+      ],
+      [
+       -51.1,
+       1.3,
+       0
+      ],
+      40,
+      -4
+     ],
+     [
+      1.4,
+      [
+       -48.8,
+       0.9,
+       0.7
+      ],
+      [
+       -51.1,
+       1.5,
+       0
+      ],
+      36,
+      3
+     ]
+    ],
+    "shake": 0.03
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.1,
+      0
+     ],
+     "face": 80,
+     "expr": [
+      [
+       0,
+       "shocked"
+      ],
+      [
+       0.45,
+       "effort"
+      ]
+     ],
+     "acts": [
+      [
+       -1,
+       "ready"
+      ]
+     ],
+     "look": [
+      -44,
+      1.6,
+      0
+     ],
+     "sweat": 1
+    }
+   ],
+   "fog": [
+    [
+     0,
+     1.5,
+     15
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -53,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 10
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "lines": [
+    [
+     0.3,
+     1.3
+    ]
+   ],
+   "sfx": [
+    [
+     0.1,
+     "heart",
+     1.1
+    ],
+    [
+     0.8,
+     "heart",
+     1.2
+    ],
+    [
+     0.2,
+     "riser",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "8.0-0.05",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -47.6,
+       1.35,
+       0.5
+      ],
+      [
+       -43,
+       1.45,
+       0
+      ],
+      38
+     ],
+     [
+      1.1,
+      [
+       -47.3,
+       1.4,
+       0.4
+      ],
+      [
+       -43,
+       1.5,
+       0
+      ],
+      35
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "pc",
+     "char": "bobby",
+     "path": [
+      [
+       0,
+       -41.9,
+       0.1
+      ],
+      [
+       1.2,
+       -43.4,
+       0.05
+      ]
+     ],
+     "expr": "neutral"
+    }
+   ],
+   "fog": [
+    [
+     0,
+     1.2,
+     6.6
+    ],
+    [
+     1.1,
+     1.3,
+     7.2
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -43,
+     0
+    ],
+    "size": [
+     5,
+     5
+    ],
+    "n": 8,
+    "o": 0.6
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "steps": [
+    0,
+    1,
+    0.45,
+    0.6
+   ],
+   "sfx": [
+    [
+     0,
+     "heart",
+     1.1
+    ]
+   ]
+  },
+  {
+   "cue": "8.4-0.04",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -46.3,
+       1.5,
+       0.85
+      ],
+      [
+       -44.2,
+       1.62,
+       0
+      ],
+      40,
+      -2
+     ],
+     [
+      1.3,
+      [
+       -46.0,
+       1.6,
+       0.65
+      ],
+      [
+       -44.2,
+       1.72,
+       0
+      ],
+      36
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "pc",
+     "char": "bobby",
+     "at": [
+      -44.2,
+      0
+     ],
+     "face": -70,
+     "expr": [
+      [
+       0,
+       "smirk"
+      ],
+      [
+       0.5,
+       "worried"
+      ]
+     ],
+     "acts": [
+      [
+       0.1,
+       "shrug"
+      ]
+     ],
+     "look": "cam"
+    }
+   ],
+   "fog": [
+    [
+     0,
+     2.2,
+     12
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -41.5,
+     -1
+    ],
+    "size": [
+     5,
+     5
+    ],
+    "n": 10
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "labels": [
+    {
+     "t": "@8.6-0.05",
+     "text": "A POLICEMAN?!",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 112,
+     "bg": "#1b2242",
+     "fg": "#fff",
+     "rot": -3
+    }
+   ],
+   "flash": [
+    [
+     0,
+     0.35
+    ]
+   ],
+   "shakes": [
+    [
+     0,
+     0.07
+    ]
+   ],
+   "sfx": [
+    [
+     0,
+     "boom",
+     0.8
+    ],
+    [
+     "@8.6-0.05",
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "9.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -49.4,
+       1.55,
+       4.5
+      ],
+      [
+       -49.5,
+       1.35,
+       0
+      ],
+      40
+     ],
+     [
+      2.6,
+      [
+       -49.5,
+       1.6,
+       4.0
+      ],
+      [
+       -49.5,
+       1.4,
+       0
+      ],
+      40
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -49.98,
+      0
+     ],
+     "face": 78,
+     "expr": [
+      [
+       0,
+       "worried"
+      ],
+      [
+       "@9.6",
+       "shocked"
+      ]
+     ],
+     "acts": [
+      [
+       "@9.6+0.1",
+       "handsOnHead"
+      ]
+     ],
+     "look": [
+      [
+       0,
+       "pc.head"
+      ],
+      [
+       "@9.10-0.1",
+       "cam"
+      ]
+     ]
+    },
+    {
+     "id": "pc",
+     "char": "bobby",
+     "at": [
+      -49.02,
+      -0.05
+     ],
+     "face": -62,
+     "expr": "neutral",
+     "acts": [
+      [
+       -1,
+       "talk"
+      ]
+     ],
+     "look": "sam.head"
+    }
+   ],
+   "fog": [
+    [
+     0,
+     2.5,
+     24
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -50,
+     -3
+    ],
+    "size": [
+     7,
+     4
+    ],
+    "n": 10
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "labels": [
+    {
+     "t": "@9.6-0.05",
+     "text": "15 MINUTES AGO",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 108,
+     "bg": "#ff3b30",
+     "fg": "#fff"
+    }
+   ],
+   "sfx": [
+    [
+     "@9.6-0.05",
+     "stamp",
+     0.7
+    ]
+   ]
+  },
+  {
+   "cue": "10.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -48.0,
+       1.0,
+       4.0
+      ],
+      [
+       -43.3,
+       1.2,
+       -0.6
+      ],
+      46,
+      -3
+     ],
+     [
+      2.6,
+      [
+       -48.3,
+       1.2,
+       4.2
+      ],
+      [
+       -43.3,
+       1.25,
+       -0.6
+      ],
+      46,
+      2
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "p1",
+     "char": "bobby",
+     "path": [
+      [
+       0,
+       -41.0,
+       -0.6
+      ],
+      [
+       2.6,
+       -44.2,
+       -0.2
+      ]
+     ],
+     "acts": [
+      [
+       -1,
+       "peer"
+      ]
+     ],
+     "expr": "worried"
+    },
+    {
+     "id": "p2",
+     "char": "civ3",
+     "path": [
+      [
+       0,
+       -40.4,
+       0.3
+      ],
+      [
+       2.6,
+       -43.2,
+       0.55
+      ]
+     ],
+     "acts": [
+      [
+       -1,
+       "wave"
+      ]
+     ],
+     "expr": "shout"
+    },
+    {
+     "id": "p3",
+     "char": "civ1",
+     "path": [
+      [
+       0,
+       -41.0,
+       -2.2
+      ],
+      [
+       2.6,
+       -43.9,
+       -1.5
+      ]
+     ],
+     "acts": [
+      [
+       -1,
+       "peer"
+      ]
+     ],
+     "expr": "worried"
+    },
+    {
+     "id": "p4",
+     "char": "ref",
+     "path": [
+      [
+       0,
+       -38.5,
+       -1.9
+      ],
+      [
+       2.6,
+       -41.5,
+       -1.6
+      ]
+     ],
+     "expr": "worried"
+    }
+   ],
+   "fog": [
+    [
+     0,
+     2.5,
+     13
+    ]
+   ],
+   "puffs": {
+    "at": [
+     -42,
+     0
+    ],
+    "size": [
+     11,
+     9
+    ],
+    "n": 12
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "labels": [
+    {
+     "t": "@10.6-0.05",
+     "text": "SEARCH PARTY",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 116,
+     "bg": "#ffd23f"
+    }
+   ],
+   "steps": [
+    0,
+    2.4,
+    0.28,
+    0.3
+   ],
+   "sfx": [
+    [
+     "@10.6-0.05",
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "11.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       0.4,
+       1.7,
+       154.1
+      ],
+      [
+       0,
+       1.25,
+       149
+      ],
+      48,
+      0
+     ],
+     [
+      3.1,
+      [
+       -0.2,
+       1.6,
+       153.9
+      ],
+      [
+       0,
+       1.28,
+       149
+      ],
+      47
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "v1",
+     "char": "civ1",
+     "at": [
+      -1.0,
+      149.1
+     ],
+     "face": 16,
+     "expr": "smile",
+     "acts": [
+      [
+       -1,
+       "handsOnHead",
+       {
+        "end": 1.0
+       }
+      ],
+      [
+       1.3,
+       "laugh",
+       {
+        "in": 0.3
+       }
+      ]
+     ],
+     "look": "cam"
+    },
+    {
+     "id": "v2",
+     "char": "civ2",
+     "at": [
+      -0.36,
+      148.4
+     ],
+     "face": 5,
+     "expr": "smile",
+     "acts": [
+      [
+       0.9,
+       "laugh",
+       {
+        "in": 0.3
+       }
+      ]
+     ],
+     "look": "cam"
+    },
+    {
+     "id": "v3",
+     "char": "civ3",
+     "at": [
+      0.36,
+      148.45
+     ],
+     "face": -6,
+     "expr": "smirk",
+     "acts": [
+      [
+       1.5,
+       "laugh",
+       {
+        "in": 0.3
+       }
+      ]
+     ],
+     "look": "cam"
+    },
+    {
+     "id": "v4",
+     "char": "civ4",
+     "at": [
+      1.02,
+      149.15
+     ],
+     "face": -22,
+     "expr": "smile",
+     "acts": [
+      [
+       1.6,
+       "laugh",
+       {
+        "in": 0.3
+       }
+      ]
+     ],
+     "look": "cam"
+    }
+   ],
+   "tufts": false,
+   "props": [
+    {
+     "box": [
+      12,
+      0.1,
+      9
+     ],
+     "at": [
+      0,
+      -0.05,
+      150
+     ],
+     "color": "#8a6a4c",
+     "wall": 1
+    },
+    {
+     "box": [
+      12,
+      4.4,
+      0.2
+     ],
+     "at": [
+      0,
+      2.2,
+      146.8
+     ],
+     "color": "#d9cdb4",
+     "wall": 1
+    },
+    {
+     "box": [
+      12,
+      1.3,
+      0.24
+     ],
+     "at": [
+      0,
+      0.65,
+      146.82
+     ],
+     "color": "#3f7a68",
+     "wall": 1
+    },
+    {
+     "box": [
+      0.2,
+      4.4,
+      9
+     ],
+     "at": [
+      -5,
+      2.2,
+      150
+     ],
+     "color": "#cbbfa6",
+     "wall": 1
+    },
+    {
+     "box": [
+      0.2,
+      4.4,
+      9
+     ],
+     "at": [
+      5,
+      2.2,
+      150
+     ],
+     "color": "#cbbfa6",
+     "wall": 1
+    },
+    {
+     "box": [
+      7.6,
+      0.1,
+      0.5
+     ],
+     "at": [
+      0,
+      0.5,
+      147.3
+     ],
+     "color": "#7a5234"
+    },
+    {
+     "box": [
+      8.4,
+      0.12,
+      0.08
+     ],
+     "at": [
+      0,
+      2.15,
+      146.98
+     ],
+     "color": "#7a5234"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      -3.4,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      0,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      3.4,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      -3.2,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      -2.1,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      2.3,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      3.3,
+      1.72,
+      147.05
+     ],
+     "color": "#f4f1e8"
+    }
+   ],
+   "light": {
+    "sky": [
+     "#e7d8b8",
+     "#e7d8b8"
+    ],
+    "sun": "#ffd79a",
+    "sunI": 2.0,
+    "hemiI": 1.9,
+    "fog": "#efe2c8"
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "puffs": {
+    "at": [
+     0,
+     149
+    ],
+    "size": [
+     5,
+     2
+    ],
+    "n": 7,
+    "color": "#ffffff",
+    "o": 0.22,
+    "h": 2.6
+   },
+   "shadow": 7,
+   "labels": [
+    {
+     "t": "@11.8-0.05",
+     "text": "WASHED. DRESSED.",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 104,
+     "bg": "#ffd23f"
+    }
+   ],
+   "sfx": [
+    [
+     "@11.8-0.05",
+     "pop",
+     0.5
+    ]
+   ],
+   "in": "flash"
+  },
+  {
+   "cue": "11.10+0.3",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -0.9,
+       1.15,
+       151.5
+      ],
+      [
+       0,
+       1.35,
+       148.8
+      ],
+      42,
+      -4
+     ],
+     [
+      1.5,
+      [
+       0.5,
+       1.2,
+       151.2
+      ],
+      [
+       0.1,
+       1.35,
+       148.8
+      ],
+      42,
+      4
+     ]
+    ],
+    "shake": 0.03
+   },
+   "actors": [
+    {
+     "id": "v2",
+     "char": "civ2",
+     "at": [
+      -0.5,
+      148.7
+     ],
+     "face": 8,
+     "expr": "joy",
+     "acts": [
+      [
+       -1,
+       "laugh",
+       {
+        "in": 0
+       }
+      ]
+     ]
+    },
+    {
+     "id": "v4",
+     "char": "civ4",
+     "at": [
+      0.55,
+      148.8
+     ],
+     "face": -12,
+     "expr": "joy",
+     "acts": [
+      [
+       -1.4,
+       "laugh",
+       {
+        "in": 0
+       }
+      ]
+     ]
+    },
+    {
+     "id": "v3",
+     "char": "civ3",
+     "at": [
+      0,
+      147.9
+     ],
+     "face": 0,
+     "expr": "joy",
+     "acts": [
+      [
+       -1,
+       "cheer",
+       {
+        "in": 0
+       }
+      ]
+     ]
+    }
+   ],
+   "tufts": false,
+   "props": [
+    {
+     "box": [
+      12,
+      0.1,
+      9
+     ],
+     "at": [
+      0,
+      -0.05,
+      150
+     ],
+     "color": "#8a6a4c",
+     "wall": 1
+    },
+    {
+     "box": [
+      12,
+      4.4,
+      0.2
+     ],
+     "at": [
+      0,
+      2.2,
+      146.8
+     ],
+     "color": "#d9cdb4",
+     "wall": 1
+    },
+    {
+     "box": [
+      12,
+      1.3,
+      0.24
+     ],
+     "at": [
+      0,
+      0.65,
+      146.82
+     ],
+     "color": "#3f7a68",
+     "wall": 1
+    },
+    {
+     "box": [
+      0.2,
+      4.4,
+      9
+     ],
+     "at": [
+      -5,
+      2.2,
+      150
+     ],
+     "color": "#cbbfa6",
+     "wall": 1
+    },
+    {
+     "box": [
+      0.2,
+      4.4,
+      9
+     ],
+     "at": [
+      5,
+      2.2,
+      150
+     ],
+     "color": "#cbbfa6",
+     "wall": 1
+    },
+    {
+     "box": [
+      7.6,
+      0.1,
+      0.5
+     ],
+     "at": [
+      0,
+      0.5,
+      147.3
+     ],
+     "color": "#7a5234"
+    },
+    {
+     "box": [
+      8.4,
+      0.12,
+      0.08
+     ],
+     "at": [
+      0,
+      2.15,
+      146.98
+     ],
+     "color": "#7a5234"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      -3.4,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      0,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      3.4,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      -3.2,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      -2.1,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      2.3,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      3.3,
+      1.72,
+      147.05
+     ],
+     "color": "#f4f1e8"
+    }
+   ],
+   "light": {
+    "sky": [
+     "#e7d8b8",
+     "#e7d8b8"
+    ],
+    "sun": "#ffd79a",
+    "sunI": 2.0,
+    "hemiI": 1.9,
+    "fog": "#efe2c8"
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "shadow": 7,
+   "sfx": [
+    [
+     0,
+     "cheer",
+     0.5
+    ]
+   ]
+  },
+  {
+   "cue": "11.14-0.12",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       0.9,
+       1.55,
+       149.8
+      ],
+      [
+       0.05,
+       1.6,
+       152.3
+      ],
+      38
+     ],
+     [
+      1.5,
+      [
+       0.7,
+       1.6,
+       150.1
+      ],
+      [
+       0.05,
+       1.68,
+       152.3
+      ],
+      36
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      0,
+      152.3
+     ],
+     "face": 160,
+     "expr": [
+      [
+       0,
+       "shocked"
+      ],
+      [
+       0.3,
+       "smile"
+      ]
+     ],
+     "acts": [
+      [
+       0.2,
+       "shrug"
+      ]
+     ],
+     "look": "cam"
+    }
+   ],
+   "tufts": false,
+   "props": [
+    {
+     "box": [
+      12,
+      0.1,
+      9
+     ],
+     "at": [
+      0,
+      -0.05,
+      150
+     ],
+     "color": "#8a6a4c",
+     "wall": 1
+    },
+    {
+     "box": [
+      12,
+      4.4,
+      0.2
+     ],
+     "at": [
+      0,
+      2.2,
+      146.8
+     ],
+     "color": "#d9cdb4",
+     "wall": 1
+    },
+    {
+     "box": [
+      12,
+      1.3,
+      0.24
+     ],
+     "at": [
+      0,
+      0.65,
+      146.82
+     ],
+     "color": "#3f7a68",
+     "wall": 1
+    },
+    {
+     "box": [
+      0.2,
+      4.4,
+      9
+     ],
+     "at": [
+      -5,
+      2.2,
+      150
+     ],
+     "color": "#cbbfa6",
+     "wall": 1
+    },
+    {
+     "box": [
+      0.2,
+      4.4,
+      9
+     ],
+     "at": [
+      5,
+      2.2,
+      150
+     ],
+     "color": "#cbbfa6",
+     "wall": 1
+    },
+    {
+     "box": [
+      7.6,
+      0.1,
+      0.5
+     ],
+     "at": [
+      0,
+      0.5,
+      147.3
+     ],
+     "color": "#7a5234"
+    },
+    {
+     "box": [
+      8.4,
+      0.12,
+      0.08
+     ],
+     "at": [
+      0,
+      2.15,
+      146.98
+     ],
+     "color": "#7a5234"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      -3.4,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      0,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.1,
+      0.44,
+      0.4
+     ],
+     "at": [
+      3.4,
+      0.22,
+      147.3
+     ],
+     "color": "#5c3d27"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      -3.2,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      -2.1,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      2.3,
+      1.72,
+      147.05
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      0.5,
+      0.75,
+      0.14
+     ],
+     "at": [
+      3.3,
+      1.72,
+      147.05
+     ],
+     "color": "#f4f1e8"
+    },
+    {
+     "box": [
+      12,
+      4.4,
+      0.2
+     ],
+     "at": [
+      0,
+      2.2,
+      154.3
+     ],
+     "color": "#d9cdb4",
+     "wall": 1
+    },
+    {
+     "box": [
+      12,
+      1.3,
+      0.24
+     ],
+     "at": [
+      0,
+      0.65,
+      154.28
+     ],
+     "color": "#3f7a68",
+     "wall": 1
+    },
+    {
+     "box": [
+      1.3,
+      2.6,
+      0.12
+     ],
+     "at": [
+      0,
+      1.3,
+      154.16
+     ],
+     "color": "#6b4630"
+    }
+   ],
+   "light": {
+    "sky": [
+     "#e7d8b8",
+     "#e7d8b8"
+    ],
+    "sun": "#ffd79a",
+    "sunI": 2.0,
+    "hemiI": 2.6,
+    "fog": "#efe2c8"
+   },
+   "palette": "empty",
+   "crowd": 0,
+   "shadow": 7
+  },
+  {
+   "cue": "12.0-0.1",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       -43.6,
+       1.0,
+       0.6
+      ],
+      [
+       -51.2,
+       1.35,
+       -0.7
+      ],
+      42,
+      -3
+     ],
+     [
+      1.9,
+      [
+       -44.4,
+       0.9,
+       0.3
+      ],
+      [
+       -51.2,
+       1.15,
+       -1.0
+      ],
+      42,
+      2
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "sam",
+     "char": "sam",
+     "at": [
+      -51.4,
+      0
+     ],
+     "face": 90,
+     "expr": "effort",
+     "acts": [
+      [
+       0.35,
+       "dive",
+       {
+        "in": 0
+       }
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     [
+      -43.4,
+      0.6,
+      -1.9
+     ],
+     "lin"
+    ],
+    [
+     0.77,
+     "sam.lhand",
+     "arc"
+    ],
+    [
+     1.8,
+     [
+      -46,
+      0.13,
+      -6.2
+     ],
+     "lin"
+    ]
+   ],
+   "light": {
+    "sky": [
+     "#4a86cf",
+     "#ffd6a0"
+    ],
+    "sun": "#ffe2b0",
+    "sunI": 2.5,
+    "hemiI": 1.5,
+    "fog": "#f2cfa4"
+   },
+   "fog": [
+    [
+     0,
+     55,
+     210
+    ]
+   ],
+   "palette": "red",
+   "crowd": 0.8,
+   "labels": [
+    {
+     "t": 0.3,
+     "text": "623 GAMES FOR CHARLTON",
+     "x": 0.5,
+     "y": 0.175,
+     "size": 80,
+     "bg": "#c8252c",
+     "fg": "#fff"
+    }
+   ],
+   "sfx": [
+    [
+     0.77,
+     "glove",
+     1
+    ],
+    [
+     0.8,
+     "cheer",
+     0.6
+    ]
+   ],
+   "shakes": [
+    [
+     0.77,
+     0.07
+    ]
+   ],
+   "in": "flash"
+  },
+  {
+   "cue": "12.6-0.1",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       2.4,
+       0.45,
+       67.6
+      ],
+      [
+       0,
+       1.3,
+       64
+      ],
+      42,
+      -3
+     ],
+     [
+      2.3,
+      [
+       1.7,
+       1.15,
+       68.0
+      ],
+      [
+       0,
+       2.05,
+       64
+      ],
+      40,
+      0
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "st",
+     "char": "statue",
+     "at": [
+      0,
+      64
+     ],
+     "y": 1.15,
+     "face": 0,
+     "expr": "determined",
+     "acts": [
+      [
+       -60,
+       "ready",
+       {
+        "in": 0,
+        "rate": 0.0001
+       }
+      ]
+     ],
+     "seed": 0
+    }
+   ],
+   "tufts": false,
+   "props": [
+    {
+     "box": [
+      1.5,
+      1.15,
+      1.5
+     ],
+     "at": [
+      0,
+      0.575,
+      64
+     ],
+     "color": "#8f8a86"
+    },
+    {
+     "box": [
+      1.8,
+      0.18,
+      1.8
+     ],
+     "at": [
+      0,
+      0.09,
+      64
+     ],
+     "color": "#77726f"
+    },
+    {
+     "box": [
+      0.9,
+      0.34,
+      0.06
+     ],
+     "at": [
+      0,
+      0.62,
+      64.77
+     ],
+     "color": "#3a342f"
+    },
+    {
+     "box": [
+      1.0,
+      5,
+      0.14
+     ],
+     "at": [
+      -4.2,
+      3.6,
+      55.3
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      1.0,
+      5,
+      0.14
+     ],
+     "at": [
+      4.2,
+      3.6,
+      55.3
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      40,
+      1.1,
+      0.3
+     ],
+     "at": [
+      0,
+      0.55,
+      55.4
+     ],
+     "color": "#b0543f",
+     "wall": 1
+    }
+   ],
+   "light": {
+    "sky": [
+     "#4a86cf",
+     "#ffd6a0"
+    ],
+    "sun": "#ffe2b0",
+    "sunI": 2.5,
+    "hemiI": 1.5,
+    "fog": "#f2cfa4"
+   },
+   "fog": [
+    [
+     0,
+     55,
+     210
+    ]
+   ],
+   "palette": "empty",
+   "crowd": 0.0,
+   "shadow": 9,
+   "sfx": [
+    [
+     0,
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "cue": "13.0-0.06",
+   "cam": {
+    "keys": [
+     [
+      0,
+      [
+       1.2,
+       1.55,
+       69.6
+      ],
+      [
+       0.62,
+       1.62,
+       66
+      ],
+      42
+     ],
+     [
+      2.7,
+      [
+       1.1,
+       1.55,
+       69.2
+      ],
+      [
+       0.62,
+       1.64,
+       66
+      ],
+      40
+     ]
+    ]
+   },
+   "actors": [
+    {
+     "id": "jax",
+     "char": "jax",
+     "at": [
+      1.0,
+      66.3
+     ],
+     "face": 8,
+     "expr": [
+      [
+       0,
+       "smirk"
+      ],
+      [
+       1.0,
+       "smile"
+      ]
+     ],
+     "acts": [
+      [
+       -2,
+       "talk"
+      ],
+      [
+       "@13.3",
+       "point"
+      ],
+      [
+       "@13.7",
+       "shrug",
+       {
+        "in": 0.15
+       }
+      ]
+     ],
+     "look": "cam",
+     "speak": true
+    },
+    {
+     "id": "st",
+     "char": "statue",
+     "at": [
+      -0.35,
+      64
+     ],
+     "y": 1.15,
+     "face": 0,
+     "expr": "determined",
+     "acts": [
+      [
+       -60,
+       "ready",
+       {
+        "in": 0,
+        "rate": 0.0001
+       }
+      ]
+     ],
+     "seed": 0
+    }
+   ],
+   "tufts": false,
+   "props": [
+    {
+     "box": [
+      1.5,
+      1.15,
+      1.5
+     ],
+     "at": [
+      -0.35,
+      0.575,
+      64
+     ],
+     "color": "#8f8a86"
+    },
+    {
+     "box": [
+      1.8,
+      0.18,
+      1.8
+     ],
+     "at": [
+      -0.35,
+      0.09,
+      64
+     ],
+     "color": "#77726f"
+    },
+    {
+     "box": [
+      0.9,
+      0.34,
+      0.06
+     ],
+     "at": [
+      -0.35,
+      0.62,
+      64.77
+     ],
+     "color": "#3a342f"
+    },
+    {
+     "box": [
+      1.0,
+      5,
+      0.14
+     ],
+     "at": [
+      -4.2,
+      3.6,
+      55.3
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      1.0,
+      5,
+      0.14
+     ],
+     "at": [
+      4.2,
+      3.6,
+      55.3
+     ],
+     "color": "#c8252c"
+    },
+    {
+     "box": [
+      40,
+      1.1,
+      0.3
+     ],
+     "at": [
+      0,
+      0.55,
+      55.4
+     ],
+     "color": "#b0543f",
+     "wall": 1
+    }
+   ],
+   "light": {
+    "sky": [
+     "#4a86cf",
+     "#ffd6a0"
+    ],
+    "sun": "#ffe2b0",
+    "sunI": 2.5,
+    "hemiI": 1.5,
+    "fog": "#f2cfa4"
+   },
+   "fog": [
+    [
+     0,
+     55,
+     210
+    ]
+   ],
+   "palette": "empty",
+   "crowd": 0.0,
+   "shadow": 9,
+   "sfx": [
+    [
+     0,
+     "pop",
+     0.5
+    ]
+   ],
+   "in": "punch"
+  }
+ ]
+}
