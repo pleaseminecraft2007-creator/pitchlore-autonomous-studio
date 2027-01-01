@@ -13,9 +13,14 @@ export function toonRamp() {
   const d = new Uint8Array([92, 92, 168, 232, 255, 255]);
   grad = new THREE.DataTexture(d, 6, 1, THREE.RedFormat); grad.minFilter = grad.magFilter = THREE.LinearFilter; grad.needsUpdate = true; return grad;
 }
-export function toon(opts = {}, rim = .35) {
+const DEFORM = `#include <begin_vertex>
+  if (fi.w > 0.) { float a = -fi.z * (fi.z > 0. ? uCurl.x : uCurl.y) * fi.w; vec2 q = transformed.xy - fi.xy; transformed.xy = fi.xy + vec2(q.x * cos(a) - q.y * sin(a), q.x * sin(a) + q.y * cos(a)); }
+  if (cl > 0.) { float r = sin(position.y * 46. + position.x * 17. - uWave.w * 9.) * .5 + sin(position.y * 23. - position.z * 31. + uWave.w * 13.) * .5; transformed += uWave.xyz * cl + normal * (r * uRip * cl); }`;
+const DHEAD = 'attribute float cl; attribute vec4 fi; uniform vec4 uWave; uniform vec2 uCurl; uniform float uRip;\n';
+const bindDeform = (s, d) => { s.uniforms.uWave = d.wave; s.uniforms.uCurl = d.curl; s.uniforms.uRip = d.rip; s.vertexShader = DHEAD + s.vertexShader.replace('#include <begin_vertex>', DEFORM); };
+export function toon(opts = {}, rim = .35, deform = null) {
   const m = new THREE.MeshToonMaterial({ gradientMap: toonRamp(), ...opts });
-  if (rim) m.onBeforeCompile = s => {
+  if (rim) m.onBeforeCompile = s => { if (deform) bindDeform(s, deform);
     s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>',
       `float rimF = pow(1.0 - clamp(dot(normalize(vViewPosition), normal),0.,1.), 3.2);
        outgoingLight += vec3(1.0,.86,.62) * smoothstep(.35,.6,rimF) * ${rim.toFixed(2)} * clamp(normal.y*.6+.55,0.,1.);
@@ -23,15 +28,17 @@ export function toon(opts = {}, rim = .35) {
   };
   return m;
 }
-export function outlineMat(u, color = '#171326', own = false) {
+export function outlineMat(u, color = '#171326', own = false, deform = null) {
   const m = new THREE.MeshBasicMaterial({ color, side: THREE.BackSide });
-  m.onBeforeCompile = s => { s.uniforms.uT = u;
-    s.vertexShader = 'uniform float uT;\n' + (own ? 'attribute float ow;\n' : '') + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n transformed += normalize(normal)*uT' + (own ? '*ow' : '') + ';'); };
+  m.onBeforeCompile = s => { s.uniforms.uT = u; if (deform) bindDeform(s, deform); const at = deform ? DEFORM : '#include <begin_vertex>';
+    s.vertexShader = 'uniform float uT;\n' + (own ? 'attribute float ow;\n' : '') + s.vertexShader.replace(at, at + '\n transformed += normalize(normal)*uT' + (own ? '*ow' : '') + ';'); };
   return m;
 }
 
 // ---- geometry helpers: every part is authored in bind pose, root space ----
+let CL = null, FI = null; // cloth weight fn(x,y,z) and finger data for the part being built
 function finish(g, color, skinFn, ow = 1) {
+  { const p = g.attributes.position, c = new Float32Array(p.count), f = new Float32Array(p.count * 4); for (let i = 0; i < p.count; i++) { if (CL) c[i] = CL(p.getX(i), p.getY(i), p.getZ(i)); if (FI) f.set([FI.x, FI.y, FI.s, ss(FI.y + .01, FI.y - FI.l * 1.9, p.getY(i))], i * 4); } g.setAttribute('cl', new THREE.BufferAttribute(c, 1)); g.setAttribute('fi', new THREE.BufferAttribute(f, 4)); }
   const owA = new Float32Array(g.attributes.position.count); for (let i = 0; i < owA.length; i++) owA[i] = typeof ow === 'function' ? ow(g.attributes.position.getX(i), g.attributes.position.getY(i)) : ow; g.setAttribute('ow', new THREE.BufferAttribute(owA, 1));
   const p = g.attributes.position, n = p.count;
   if (!g.attributes.color) { const c = new Float32Array(n * 3); const k = C(color); for (let i = 0; i < n; i++) c.set([k.r, k.g, k.b], i * 3); g.setAttribute('color', new THREE.BufferAttribute(c, 3)); }
@@ -106,7 +113,7 @@ export function buildBody(ch) {
   const coat = !!k.coat; const hemY = coat ? hY - .34 : hem;
   const tors = [T(hemY, .001, .001, sh), T(hemY + .02, .15, .1, '#14121f'), T(hemY, coat ? .225 : .208, coat ? .175 : .165, k.hem || sh), T(hemY + .025, coat ? .22 : .206, coat ? .172 : .163, k.hem || sh), T(hemY + .025, coat ? .22 : .206, coat ? .172 : .163, sh), T(hY + .04, .172, .128, sh), T(hY + .14, .158, .114, sh), T(hY + .24, .172, .12, sh), T(chY + .1, .19, .127, sh), T(chY + .1, .19, .127, yk), T(chY + .165, .196, .122, yk), T(chY + .215, .183, .108, yk), T(chY + .25, .135, .09, yk), T(chY + .268, .088, .078, yk), T(chY + .268, .086, .078, k.collar || k.trim || '#fff'), T(chY + .292, .074, .07, k.collar || k.trim || '#fff', .004), T(chY + .292, .05, .05, sk, .004)];
   const tw = (x, y) => { const a = ss(hY, spY + .05, y), b = ss(spY + .06, chY + .08, y); return [[B.hips, 1 - a], [B.spine, a * (1 - b)], [B.chest, a * b]]; };
-  g.push(tube(tors, 28, 'y', tw));
+  CL = (x, y) => ss(chY + .05, hemY, y); g.push(tube(tors, 28, 'y', tw)); CL = null;
   g.push(tube([{ c: [0, nkY - .07, 0], a: .057, b: .057, col: sk }, { c: [0, nkY + .03, 0], a: .053, b: .055, col: sk }, { c: [0, nkY + .09, .0], a: .05, b: .05, col: sk }], 14, 'y', (x, y) => { const a = ss(nkY - .04, nkY + .06, y); return [[B.chest, 1 - a], [B.neck, a]]; }));
   // pelvis
   if (!coat) g.push(ell(0, hY - .06, 0, .155 * bulk, .1, .12 * bulk, k.shorts, B.hips, 20));
@@ -116,9 +123,9 @@ export function buildBody(ch) {
     const pants = k.pants; const th = pants || sk, sc = k.socks || pants || '#fff', r = (y, a, b, col, oz = 0) => ({ c: [x, y, oz], a: a * bulk, b: b * bulk, col });
     if (pants) g.push(tube([r(hY - .02, .05, .07, pants), r(hY - .08, .074, .086, pants), r(hY - .14, .086, .094, pants), r(hY - .2, .09, .096, pants), r(kY + .03, .078, .082, pants), r(kY - .05, .074, .078, pants), r(kY - .2, .072, .078, pants, -.006), r(aY + .1, .066, .072, pants), r(aY + .03, .07, .078, pants), r(aY + .028, .05, .055, k.hem || pants), r(aY - .0, .045, .05, pants)], 18, 'y', lw));
     else {
-      g.push(tube([r(hY - .02, .07, .08, th), r(hY - .12, .083, .09, th), r(hY - .26, .074, .082, th), r(kY + .06, .06, .066, th), r(kY, .056, .063, th, .004), r(kY - .045, .054, .058, th), r(kY - .045, .058, .062, sc), r(kY - .075, .061, .066, k.sockTop || sc, -.004), r(kY - .1, .061, .068, k.sockTop || sc, -.007), r(kY - .1, .061, .068, sc, -.007), r(kY - .15, .063, .074, sc, -.013), r(kY - .24, .053, .06, sc, -.009), r(aY + .07, .04, .044, sc), r(aY, .04, .046, sc)], 18, 'y', lw));
+      g.push(tube([r(hY - .02, .07, .08, k.shorts), r(hY - .12, .083, .09, k.shorts), r(hY - .175, .08, .087, k.shorts), r(hY - .175, .08, .087, th), r(hY - .26, .074, .082, th), r(kY + .06, .06, .066, th), r(kY, .056, .063, th, .004), r(kY - .045, .054, .058, th), r(kY - .045, .058, .062, sc), r(kY - .075, .061, .066, k.sockTop || sc, -.004), r(kY - .1, .061, .068, k.sockTop || sc, -.007), r(kY - .1, .061, .068, sc, -.007), r(kY - .15, .063, .074, sc, -.013), r(kY - .24, .053, .06, sc, -.009), r(aY + .07, .04, .044, sc), r(aY, .04, .046, sc)], 18, 'y', lw));
       const sw = (X, y) => { const c = ss(hY + .03, hY - .1, y); return [[B.hips, 1 - c * .85], [bh, c * .85]]; };
-      g.push(tube([r(hY + .0, .03, .06, k.shorts), r(hY - .05, .066, .086, k.shorts), r(hY - .11, .084, .1, k.shorts), r(hY - .15, .1, .115, k.shorts), r(hY - .215, .11, .122, k.shorts), r(hY - .215, .11, .122, k.trim || k.shorts), r(hY - .238, .112, .124, k.trim || k.shorts), r(hY - .236, .09, .1, '#14121f')], 20, 'y', sw));
+      CL = (q, y) => .22 * ss(hY - .12, hY - .24, y); g.push(tube([r(hY + .0, .03, .06, k.shorts), r(hY - .05, .066, .086, k.shorts), r(hY - .11, .084, .1, k.shorts), r(hY - .15, .1, .115, k.shorts), r(hY - .215, .11, .122, k.shorts), r(hY - .215, .11, .122, k.trim || k.shorts), r(hY - .238, .112, .124, k.trim || k.shorts), r(hY - .236, .09, .1, '#14121f')], 20, 'y', sw)); CL = null;
     }
     const bt = k.boots || '#fff', so = k.sole || '#22202e', fz = (z, y, a, b, col) => ({ c: [x, aY - .02 + y, z], a, b, col });
     g.push(tube([fz(-.088, .0, .001, .001, bt), fz(-.085, -.002, .03, .03, bt), fz(-.05, .008, .046, .05, bt), fz(.0, .012, .051, .056, bt), fz(.06, -.003, .053, .044, bt), fz(.12, -.014, .053, .034, bt), fz(.165, -.02, .044, .027, bt), fz(.19, -.024, .024, .018, bt), fz(.197, -.025, .001, .001, bt)], 16, 'z', () => [[ba, 1]]));
@@ -134,7 +141,7 @@ export function buildBody(ch) {
     const gl = k.gloves, hc = gl || sk, q = gl ? 1.32 : 1.05, hy = wY - .045 * q;
     if (gl) g.push(tube([ar(wY + .075, .04, .04, k.gloveTrim || '#fff'), ar(wY + .07, .06, .062, k.gloveTrim || '#fff'), ar(wY + .01, .06, .063, k.gloveTrim || '#fff'), ar(wY - .03, .04, .045, gl)], 14, 'y', () => [[b3, .6], [b2, .4]]));
     g.push(ell(X, hy, .002, .026 * q, .05 * q, .042 * q, hc, b3, 14));
-    for (let f = 0; f < 4; f++) { const fz2 = (f - 1.5) * .021 * q, fl = [.03, .035, .033, .026][f] * (gl ? 1.05 : 1.05); g.push(ell(X - s * .006, hy - .045 * q - fl * .55, fz2, .0145 * q, fl, .0125 * q, hc, b3, 8, [0, 0, -s * .18])); }
+    for (let f = 0; f < 4; f++) { FI = { x: X - s * .012, y: hy - .04 * q, s, l: .035 * q }; const fz2 = (f - 1.5) * .021 * q, fl = [.03, .035, .033, .026][f] * (gl ? 1.05 : 1.05); g.push(ell(X - s * .006, hy - .045 * q - fl * .55, fz2, .0145 * q, fl, .0125 * q, hc, b3, 8, [0, 0, -s * .05])); } FI = null;
     g.push(ell(X - s * .008, hy + .0, .045 * q, .0135 * q, .033 * q, .013 * q, hc, b3, 8, [-.7, 0, 0]));
   }
   // head
@@ -144,7 +151,7 @@ export function buildBody(ch) {
   hairParts(ch.hair, ch.hairColor, hc).forEach(x => g.push(x));
   if (ch.beard) { const bg = headGeo(56, d => { const ax = Math.abs(d.x); const top = ax > .55 ? -.05 + (ax - .55) * .5 : -.36; const mouth = Math.hypot(d.x / .5, (d.y + .5) / .17) < 1 && d.z > .3; return d.z > -.2 && d.y < top && !mouth ? 1.035 : .9; }); bg.translate(0, hc, 0); g.push(finish(bg, ch.hairColor, () => [[B.head, 1]])); }
   if (ch.headphones) { for (const s of [-1, 1]) g.push(ell(s * .1, nkY - .01, .075, .038, .05, .03, ch.headphones, B.chest, 14, [0, s * .6, 0])); const tg = new THREE.TorusGeometry(.105, .016, 8, 24, Math.PI * 1.25); tg.rotateX(-Math.PI / 2 + .25); tg.rotateY(Math.PI * 1.125 + Math.PI / 2 * 0); tg.translate(0, nkY - .005, .0); g.push(finish(tg, '#f4efe6', () => [[B.chest, 1]])); }
-  if (ch.scarf) { const tg = new THREE.TorusGeometry(.082, .036, 10, 24); tg.rotateX(Math.PI / 2); tg.translate(0, nkY - .035, .005); g.push(finish(tg, ch.scarf[0], () => [[B.chest, 1]])); for (let i = 0; i < 6; i++) g.push(ell(.065, nkY - .07 - i * .042, .122 + .006 * Math.min(i, 2), .034, .034, .02, ch.scarf[i % 2], B.chest, 12, undefined, .5)); }
+  if (ch.scarf) { const tg = new THREE.TorusGeometry(.082, .036, 10, 24); tg.rotateX(Math.PI / 2); tg.translate(0, nkY - .035, .005); g.push(finish(tg, ch.scarf[0], () => [[B.chest, 1]])); for (const sx of [-1, 1]) { const R2 = [], L = sx > 0 ? 7 : 5; for (let i = 0; i <= L; i++) { const y = nkY - .03 - i * .04, z = .1 + .034 * ss(0, 2, i), w = .036, e2 = { c: [sx * (.05 + .004 * i), y, z], a: w, b: .013 }; if (i) R2.push({ ...e2, col: ch.scarf[(i - 1) % 2] }); R2.push({ ...e2, a: i === 0 || i === L ? .03 : w, col: ch.scarf[i % 2] }); } CL = (x, y) => .5 * ss(nkY - .1, nkY - .3, y); g.push(tube(R2, 12, 'y', () => [[B.chest, 1]], .7)); CL = null; } }
   if (ch.cap) { const cg = headGeo(40, d => d.y > .3 ? 1.12 : .9); cg.translate(0, hc, 0); g.push(finish(cg, ch.cap, () => [[B.head, 1]])); g.push(ell(0, hc + .075, .2, .11, .012, .1, ch.cap, B.head, 14, [.12, 0, 0])); }
   const m = mergeGeometries(g.map(x => x.index ? x : x), false); return { geo: m, headC: hc, dims: { hY, spY, chY, nkY, hdY, shY } };
 }
@@ -163,7 +170,7 @@ export class Character {
     const bx = D.shX * ((ch.bulk || 1) * .5 + .5); this.bx = bx;
     for (const [s2, a, e, h] of [[1, 5, 6, 7], [-1, 8, 9, 10]]) { mk(a, 2, s2 * bx, D.shY, 0); mk(e, a, 0, -D.uarm, 0); mk(h, e, 0, -D.farm, 0); }
     for (const [s2, a, e, h] of [[1, 11, 12, 13], [-1, 14, 15, 16]]) { mk(a, 0, s2 * D.hipX, 0, 0); mk(e, a, 0, -D.thigh, 0); mk(h, e, 0, -D.shin, 0); }
-    this.uT = { value: .006 }; const mat = toon({ vertexColors: true }); const mesh = new THREE.SkinnedMesh(geo, mat), ol = new THREE.SkinnedMesh(geo, outlineMat(this.uT, '#171326', true));
+    this.uT = { value: .006 }; this.def = { wave: { value: new THREE.Vector4() }, curl: { value: new THREE.Vector2(.45, .45) }, rip: { value: .002 } }; const mat = toon({ vertexColors: true }, .35, this.def); const mesh = new THREE.SkinnedMesh(geo, mat), ol = new THREE.SkinnedMesh(geo, outlineMat(this.uT, '#171326', true, this.def));
     // bind in unscaled space
     const tmp = new THREE.Group(); tmp.add(b[0]); tmp.updateMatrixWorld(true); const sk = new THREE.Skeleton(b); this.root.add(b[0]); this.root.add(mesh); this.root.add(ol); mesh.bind(sk, new THREE.Matrix4()); ol.bind(sk, new THREE.Matrix4());
     mesh.castShadow = true; mesh.receiveShadow = true; mesh.frustumCulled = ol.frustumCulled = false; mesh.bindMode = ol.bindMode = 'attached';
@@ -182,6 +189,7 @@ export class Character {
   apply(P) {
     const b = this.b, E = (o, x, y, z, or = 'YXZ') => o.quaternion.setFromEuler(new THREE.Euler(x, y, z, or));
     b[0].position.set(P.hpx, D.hipY + P.y, P.hpz); E(b[0], P.hx, P.hy, P.hz); E(b[1], P.sx * .45, P.sy * .4, P.sz * .5); E(b[2], P.sx * .55, P.sy * .6, P.sz * .5); E(b[3], P.nx * .4, P.ny * .4, P.nz * .4); E(b[4], P.nx * .6, P.ny * .6, P.nz * .6);
+    this.def.curl.value.set(P.lC, P.rC);
     b[0].updateMatrix(); const hinv = b[0].matrix.clone().invert(), hq = b[0].quaternion.clone();
     for (const [s, a, e, h, c] of [[1, 11, 12, 13, 'l'], [-1, 14, 15, 16, 'r']]) {
       const t = V(P[c + 'fx'], P[c + 'fy'] + D.ankle, P[c + 'fz']).applyMatrix4(hinv).sub(b[a].position); const L1 = D.thigh, L2 = D.shin; let d = t.length(); const mx = L1 + L2 - .004; const dir = t.clone().normalize(); d = cl(d, .2, mx);
