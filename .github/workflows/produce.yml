@@ -2,7 +2,7 @@ name: produce
 # Renders storyboards that have no finished video yet. Never publishes.
 on:
   workflow_dispatch: { inputs: { episode: { description: "episode id (blank = next unfinished)", default: "" }, trial: { description: "render only, do not save state", type: boolean, default: false } } }
-  push: { branches: [main], paths: ["storyboards/**"] }
+  push: { branches: [main], paths: ["storyboards/*.json"] }
 permissions: { contents: write }
 concurrency: { group: produce, cancel-in-progress: false }
 jobs:
