@@ -1,11 +1,13 @@
 """python pipeline.py produce <id> | review <id> review.json | approve <id> | reject <id> why | publish [id] | status | pause | resume | mode <MODE>"""
-import hashlib, json, shutil, subprocess, sys, time
+import hashlib, json, os, shutil, subprocess, sys, time
 from pathlib import Path
 import studio_state as S
 ROOT = S.ROOT; PY = sys.executable; sha = lambda *a: hashlib.sha1("".join(a).encode()).hexdigest()[:16]
 def files(*g): return "".join(p.read_text() for x in g for p in sorted(ROOT.glob(x)))
 def produce(i):
-    sf = ROOT/f"storyboards/{i}.json"; st = S.read(sf); b = ROOT/f"build/{i}"; b.mkdir(parents=True, exist_ok=True); E = S.episode(i); E["title"] = st["title"]; final = b/f"{i}.mp4"; py = lambda *a: [PY, *map(str, a)]
+    sf = ROOT/f"storyboards/{i}.json"; st = S.read(sf); b = ROOT/f"build/{i}"; b.mkdir(parents=True, exist_ok=True); E = S.episode(i)
+    if E.get("status") in ("scheduled", "published") and not os.environ.get("PITCHLORE_TRIAL"): raise SystemExit(f"{i} is {E['status']}: make a new episode id instead of rebuilding it")
+    E["title"] = st["title"]; final = b/f"{i}.mp4"; py = lambda *a: [PY, *map(str, a)]
     from scripts.validate import validate
     def qc():
         from quality_control.inspect_video import inspect, verdict

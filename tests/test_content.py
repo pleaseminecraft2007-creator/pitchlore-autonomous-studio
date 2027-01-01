@@ -39,3 +39,7 @@ def test_captions_never_overlap():
     from editing.captions import build
     s = json.loads(json.dumps(ST)); ev = [l.split(",") for l in build(s, fake_speech(ST)).splitlines() if l.startswith("Dialogue: 1")]; p = lambda t: sum(float(x) * m for x, m in zip(t.split(":"), (3600, 60, 1))); iv = [(p(e[1]), p(e[2])) for e in ev]
     assert all(b[0] >= a[1] - .011 for a, b in zip(iv, iv[1:]))
+def test_scheduled_episode_cannot_be_rebuilt(monkeypatch):
+    import pipeline, studio_state as S
+    monkeypatch.delenv("PITCHLORE_TRIAL", raising=False); monkeypatch.setattr(S, "episode", lambda i: {"id": i, "status": "scheduled", "stages": {}})
+    with pytest.raises(SystemExit, match="scheduled"): pipeline.produce("glass_1999")

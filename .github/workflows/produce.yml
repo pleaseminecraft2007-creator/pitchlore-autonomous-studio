@@ -1,7 +1,7 @@
 name: produce
 # Renders storyboards that have no finished video yet. Never publishes.
 on:
-  workflow_dispatch: { inputs: { episode: { description: "episode id (blank = next unfinished)", default: "" } } }
+  workflow_dispatch: { inputs: { episode: { description: "episode id (blank = next unfinished)", default: "" }, trial: { description: "render only, do not save state", type: boolean, default: false } } }
   push: { branches: [main], paths: ["storyboards/**"] }
 permissions: { contents: write }
 concurrency: { group: produce, cancel-in-progress: false }
@@ -28,7 +28,7 @@ jobs:
         if: steps.pick.outputs.id != ''
         with: { path: "build/${{ steps.pick.outputs.id }}", key: "build-${{ steps.pick.outputs.id }}-${{ github.run_id }}", restore-keys: "build-${{ steps.pick.outputs.id }}-" }
       - if: steps.pick.outputs.id != ''
-        env: { EP: "${{ steps.pick.outputs.id }}" }
+        env: { EP: "${{ steps.pick.outputs.id }}", PITCHLORE_TRIAL: "${{ inputs.trial && '1' || '' }}" }
         run: python pipeline.py produce "$EP"
       - if: always() && steps.pick.outputs.id != ''
         uses: actions/cache/save@v4
@@ -43,5 +43,5 @@ jobs:
             build/${{ steps.pick.outputs.id }}/*.json
             build/${{ steps.pick.outputs.id }}/cover.jpg
             build/${{ steps.pick.outputs.id }}/caption.txt
-      - if: always()
+      - if: always() && !inputs.trial && steps.pick.outputs.id != ''
         run: tools/commit_state.sh "produce ${{ steps.pick.outputs.id }}"
