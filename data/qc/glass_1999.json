@@ -313,8 +313,8 @@
     "evidence": "Consistent cel shading, shadows, 3D stands and net. Marked down: background crowd is simple up close at 3.4-5.8 s and scarf tassels read as buttons."
    },
    "narration": {
-    "points": 7,
-    "evidence": "Male voice am_fenrir: widest pitch range of the male voices tested (4.4 semitones), 99.1% of words recognised in the final mix, 8.8-21 dB above background. Held at 7 until the owner has listened."
+    "points": 8,
+    "evidence": "Owner listened to this cut and said he is happy with the voice (1 Jan 2027). 99.1% of words recognised in the final mix, 8.8-21 dB above background."
    },
    "editing_pacing": {
     "points": 9,
@@ -327,10 +327,8 @@
   }
  },
  "verdict": {
-  "score": 89,
-  "publishable": false,
-  "reasons": [
-   "score 89 < 90"
-  ]
+  "score": 90,
+  "publishable": true,
+  "reasons": []
  }
 }

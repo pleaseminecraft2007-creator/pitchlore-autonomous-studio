@@ -56,18 +56,25 @@
    "at": "2027-01-01T07:36:07+00:00"
   }
  },
- "publications": {},
+ "publications": {
+  "instagram": {
+   "status": "publishing",
+   "at": "2027-01-01T19:30:00+00:00",
+   "adapter": "buffer",
+   "buffer_post_id": "6b37610e5871fb99d54e2160",
+   "asset_id": "6b375fcd3334fdbea48d71ef",
+   "note": "scheduled in Buffer"
+  }
+ },
  "revisions": 0,
- "approval": "pending",
+ "approval": "approved",
  "title": "The Goalkeeper Who Left His Goal",
- "updated": "2027-01-01T08:12:30+00:00",
+ "updated": "2027-01-01T08:19:34+00:00",
  "qc": {
   "technical_pass": true,
-  "score": 89,
-  "publishable": false,
-  "reasons": [
-   "score 89 < 90"
-  ],
+  "score": 90,
+  "publishable": true,
+  "reasons": [],
   "failed": []
  },
  "video_sha256": "2d6addfa05931feed1a4fbeb210e320134760cdfebff425cc39a4de0e2217eae",
@@ -77,7 +84,7 @@
   "duration": 40.56667,
   "ai_generated": true
  },
- "status": "ready_for_review",
+ "status": "scheduled",
  "review": {
   "reviewer": "Claude, same agent that made the video; frames viewed at 3/s plus 9/s on key action. Audio measured, not heard.",
   "video_sha256": "2d6addfa05931feed1a4fbeb210e320134760cdfebff425cc39a4de0e2217eae",
@@ -99,8 +106,8 @@
     "evidence": "Consistent cel shading, shadows, 3D stands and net. Marked down: background crowd is simple up close at 3.4-5.8 s and scarf tassels read as buttons."
    },
    "narration": {
-    "points": 7,
-    "evidence": "Male voice am_fenrir: widest pitch range of the male voices tested (4.4 semitones), 99.1% of words recognised in the final mix, 8.8-21 dB above background. Held at 7 until the owner has listened."
+    "points": 8,
+    "evidence": "Owner listened to this cut and said he is happy with the voice (1 Jan 2027). 99.1% of words recognised in the final mix, 8.8-21 dB above background."
    },
    "editing_pacing": {
     "points": 9,
@@ -111,5 +118,7 @@
     "evidence": "Every spoken claim maps to the five stored sources; kits, faces, sound and music are original; on-screen label says animated reconstruction, not likenesses."
    }
   }
- }
+ },
+ "approved_sha256": "2d6addfa05931feed1a4fbeb210e320134760cdfebff425cc39a4de0e2217eae",
+ "decision_note": "Owner approved in chat: happy with voice, schedule 11:30 AM PT 1 Jan 2027"
 }
