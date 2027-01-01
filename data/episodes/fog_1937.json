@@ -3,9 +3,9 @@
  "stages": {
   "validate": {
    "status": "ok",
-   "hash": "206328d6d4fb34dd",
+   "hash": "18eefa640b7e08a6",
    "seconds": 0.0,
-   "at": "2027-01-01T09:52:35+00:00"
+   "at": "2027-01-01T10:06:41+00:00"
   },
   "voice": {
    "status": "ok",
@@ -15,67 +15,99 @@
   },
   "compile": {
    "status": "ok",
-   "hash": "14d297da6cc0cfd8",
-   "seconds": 0.2,
-   "at": "2027-01-01T09:53:39+00:00"
+   "hash": "ee621c42f5eae924",
+   "seconds": 0.1,
+   "at": "2027-01-01T10:06:41+00:00"
   },
   "render": {
    "status": "ok",
-   "hash": "31c4a242a27bea05",
-   "seconds": 553.0,
-   "at": "2027-01-01T10:02:52+00:00"
+   "hash": "e0112ff593cfeab2",
+   "seconds": 516.8,
+   "at": "2027-01-01T10:15:18+00:00"
   },
   "sound": {
    "status": "ok",
-   "hash": "8199aa4d4fcbd25f",
-   "seconds": 19.8,
-   "at": "2027-01-01T10:03:11+00:00"
+   "hash": "1246bd0c2c3d0c72",
+   "seconds": 17.8,
+   "at": "2027-01-01T10:15:35+00:00"
   },
   "captions": {
    "status": "ok",
    "hash": "bc31aeaa060a3f19",
    "seconds": 0.0,
-   "at": "2027-01-01T10:03:11+00:00"
+   "at": "2027-01-01T10:15:35+00:00"
   },
   "assemble": {
    "status": "ok",
-   "hash": "13af5fcd376be3b8",
-   "seconds": 81.3,
-   "at": "2027-01-01T10:04:33+00:00"
+   "hash": "283b6da74f211b36",
+   "seconds": 80.8,
+   "at": "2027-01-01T10:16:56+00:00"
   },
   "quality": {
    "status": "ok",
    "hash": "da39a3ee5e6b4b0d",
-   "seconds": 25.7,
-   "at": "2027-01-01T10:04:58+00:00"
+   "seconds": 25.8,
+   "at": "2027-01-01T10:17:22+00:00"
   },
   "package": {
    "status": "ok",
    "hash": "da39a3ee5e6b4b0d",
-   "seconds": 2.5,
-   "at": "2027-01-01T10:05:01+00:00"
+   "seconds": 2.9,
+   "at": "2027-01-01T10:17:25+00:00"
   }
  },
  "publications": {},
  "revisions": 0,
  "approval": "pending",
  "title": "The Keeper Nobody Told",
- "updated": "2027-01-01T10:05:01+00:00",
+ "updated": "2027-01-01T10:18:41+00:00",
  "qc": {
   "technical_pass": true,
-  "score": null,
-  "publishable": false,
-  "reasons": [
-   "no creative review yet"
-  ],
+  "score": 90,
+  "publishable": true,
+  "reasons": [],
   "failed": []
  },
- "video_sha256": "8008fed6841c1c55fe487d34b16365dee1247ab9e9912406122e016afe59c7cb",
+ "video_sha256": "dd861f3277367374f4563d05c7be148cc8b88d32550b15f0fcf481dc7087d2a5",
  "package": {
   "caption": "The match was over. Nobody told the goalkeeper. 🌫️🧤\n\nChristmas Day 1937, Chelsea v Charlton Athletic at Stamford Bridge. Fog ends the game after 61 minutes at 1-1, and Sam Bartram stays in his goal for about 15 more, sure his team must be attacking. In his own telling a policeman found him. Newspapers that week said it was a search party.\n\nWho in your team would still be standing there? 👇\n\nSources: Associated Press and Montreal Gazette (27 Dec 1937), Bartram's autobiography, Charlton Athletic\n\nTrue story · animated reconstruction, not likenesses\n\n#FootballHistory #Goalkeeper #CharltonAthletic #FootballStories #PitchLore",
   "cover": "cover.jpg",
   "duration": 47.8,
   "ai_generated": true
  },
- "status": "ready_for_review"
+ "status": "ready_for_review",
+ "review": {
+  "reviewer": "Claude, same agent that made the video; frames viewed at 3/s plus 4/s from 20.9 to 29.6 s, and 7/s on the policeman reveal in revision 1. Audio measured, not heard.",
+  "video_sha256": "dd861f3277367374f4563d05c7be148cc8b88d32550b15f0fcf481dc7087d2a5",
+  "scores": {
+   "hook": {
+    "points": 14,
+    "evidence": "First frame is the keeper in a ready crouch facing the viewer; by 3.1 s the camera has pulled back to an empty foggy pitch with MATCH OVER stamped on it, so the contradiction is clear with sound off."
+   },
+   "storytelling": {
+    "points": 14,
+    "evidence": "Reversals at 10 s (stopped), 11.6 s (restarted), 18 s (he thinks they are winning), 20 s (they have gone), 26 s (threat), 28.6 s (policeman), 38 s (laughter), 42 s (statue). Marked down: the 623-games beat is brief."
+   },
+   "character_animation": {
+    "points": 22,
+    "evidence": "Walks, tackle, dive with ball contact at 40.7 s, peering and laughing; median slip 0.00, 90th percentile 0.08, nobody glides. Marked down: the policeman talks at 29.7-32 s without mouth movement seen in profile, and the laughing men share one hand pose."
+   },
+   "visual_quality": {
+    "points": 13,
+    "evidence": "Players dissolve into fog at 14.3-16.7 s and the helmet emerges from it at 27.6-28.4 s; bronze statue and dressing room are new sets. Marked down: plain walls in the dressing room and behind the statue, and blotchy fog on the officer's coat at 33.4 s."
+   },
+   "narration": {
+    "points": 8,
+    "evidence": "Same voice the owner approved on episode 1; he has not heard this cut. 99.3% of words recognised in the final mix, 7.8-25 dB above background; quietest margins at 12.8 s and 25.5 s."
+   },
+   "editing_pacing": {
+    "points": 9,
+    "evidence": "28 shots, 1.7 s average, longest 3.1 s; cuts land on story words; captions never overlap."
+   },
+   "accuracy_originality": {
+    "points": 10,
+    "evidence": "Five stored sources including two 27 December 1937 newspaper reports quoted by Snopes and Now I Know; the script gives both the policeman and the search-party versions; the famous misattributed photo is not used; original faces, kits, sound and music."
+   }
+  }
+ }
 }

@@ -1,0 +1,353 @@
+{
+ "video_sha256": "dd861f3277367374f4563d05c7be148cc8b88d32550b15f0fcf481dc7087d2a5",
+ "gates": [
+  {
+   "gate": "resolution",
+   "pass": true,
+   "observed": "1080x1920"
+  },
+  {
+   "gate": "codec",
+   "pass": true,
+   "observed": "h264/yuv420p/aac"
+  },
+  {
+   "gate": "frame_rate",
+   "pass": true,
+   "observed": 30.0
+  },
+  {
+   "gate": "duration",
+   "pass": true,
+   "observed": 47.8
+  },
+  {
+   "gate": "no_missing_frames",
+   "pass": true,
+   "observed": "1434 decoded, 1434 expected"
+  },
+  {
+   "gate": "file_size",
+   "pass": true,
+   "observed": "40.0 MB"
+  },
+  {
+   "gate": "no_frozen_shots",
+   "pass": true,
+   "observed": "lowest shot motion 0.49"
+  },
+  {
+   "gate": "planted_feet",
+   "pass": true,
+   "observed": {
+    "planted_samples": 1085,
+    "median_slip_ratio": 0.0,
+    "p90_slip_ratio": 0.08,
+    "max_knee_bend_deg": 147.4
+   }
+  },
+  {
+   "gate": "nobody_glides",
+   "pass": true,
+   "observed": "every moving character plants their feet"
+  },
+  {
+   "gate": "loudness",
+   "pass": true,
+   "observed": {
+    "lufs": -14.1,
+    "lra": 1.6,
+    "true_peak": -1.4
+   }
+  },
+  {
+   "gate": "no_clipping",
+   "pass": true,
+   "observed": -1.4
+  },
+  {
+   "gate": "narration_intelligible",
+   "pass": true,
+   "observed": 0.993
+  },
+  {
+   "gate": "mix_intelligible",
+   "pass": true,
+   "observed": 0.993
+  },
+  {
+   "gate": "voice_above_background",
+   "pass": true,
+   "observed": {
+    "per_line_db": [
+     17.4,
+     18.2,
+     17.7,
+     8.2,
+     18.9,
+     19.8,
+     18.3,
+     7.8,
+     13.8,
+     18.5,
+     17.8,
+     16.7,
+     13.8,
+     24.9
+    ]
+   }
+  },
+  {
+   "gate": "lip_sync",
+   "pass": true,
+   "observed": {
+    "host_frames": 104,
+    "best_correlation": 0.68,
+    "best_lag_ms": 0,
+    "correlation_at_zero": 0.68
+   }
+  },
+  {
+   "gate": "visual_pace",
+   "pass": true,
+   "observed": "28 shots, mean 1.71s, longest 3.13s"
+  },
+  {
+   "gate": "sources",
+   "pass": true,
+   "observed": 5
+  },
+  {
+   "gate": "disclosure",
+   "pass": true,
+   "observed": "True story · animated reconstruction, not likenesses"
+  }
+ ],
+ "technical_pass": true,
+ "motion": [
+  {
+   "shot": 0,
+   "mean_motion": 2.11,
+   "min_motion": 0.59,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 1,
+   "mean_motion": 1.43,
+   "min_motion": 0.15,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 2,
+   "mean_motion": 8.81,
+   "min_motion": 0.84,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 3,
+   "mean_motion": 6.74,
+   "min_motion": 2.7,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 4,
+   "mean_motion": 0.87,
+   "min_motion": 0.25,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 5,
+   "mean_motion": 1.22,
+   "min_motion": 0.17,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 6,
+   "mean_motion": 5.98,
+   "min_motion": 3.73,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 7,
+   "mean_motion": 3.22,
+   "min_motion": 0.6,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 8,
+   "mean_motion": 1.09,
+   "min_motion": 0.14,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 9,
+   "mean_motion": 2.25,
+   "min_motion": 0.53,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 10,
+   "mean_motion": 3.87,
+   "min_motion": 0.63,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 11,
+   "mean_motion": 3.42,
+   "min_motion": 2.15,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 12,
+   "mean_motion": 5.46,
+   "min_motion": 2.96,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 13,
+   "mean_motion": 1.21,
+   "min_motion": 0.47,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 14,
+   "mean_motion": 4.22,
+   "min_motion": 2.93,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 15,
+   "mean_motion": 0.49,
+   "min_motion": 0.12,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 16,
+   "mean_motion": 0.66,
+   "min_motion": 0.13,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 17,
+   "mean_motion": 3.08,
+   "min_motion": 1.03,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 18,
+   "mean_motion": 0.49,
+   "min_motion": 0.12,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 19,
+   "mean_motion": 5.8,
+   "min_motion": 2.93,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 20,
+   "mean_motion": 1.6,
+   "min_motion": 0.64,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 21,
+   "mean_motion": 1.91,
+   "min_motion": 0.5,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 22,
+   "mean_motion": 2.09,
+   "min_motion": 0.36,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 23,
+   "mean_motion": 10.64,
+   "min_motion": 4.29,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 24,
+   "mean_motion": 1.38,
+   "min_motion": 0.13,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 25,
+   "mean_motion": 11.21,
+   "min_motion": 6.52,
+   "longest_still_frames": 0
+  },
+  {
+   "shot": 26,
+   "mean_motion": 1.57,
+   "min_motion": 0.07,
+   "longest_still_frames": 4
+  },
+  {
+   "shot": 27,
+   "mean_motion": 1.02,
+   "min_motion": 0.31,
+   "longest_still_frames": 0
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "lra": 1.6,
+  "true_peak": -1.4
+ },
+ "lip_sync": {
+  "host_frames": 104,
+  "best_correlation": 0.68,
+  "best_lag_ms": 0,
+  "correlation_at_zero": 0.68
+ },
+ "foot_contact": {
+  "planted_samples": 1085,
+  "median_slip_ratio": 0.0,
+  "p90_slip_ratio": 0.08,
+  "max_knee_bend_deg": 147.4
+ },
+ "review": {
+  "reviewer": "Claude, same agent that made the video; frames viewed at 3/s plus 4/s from 20.9 to 29.6 s, and 7/s on the policeman reveal in revision 1. Audio measured, not heard.",
+  "video_sha256": "dd861f3277367374f4563d05c7be148cc8b88d32550b15f0fcf481dc7087d2a5",
+  "scores": {
+   "hook": {
+    "points": 14,
+    "evidence": "First frame is the keeper in a ready crouch facing the viewer; by 3.1 s the camera has pulled back to an empty foggy pitch with MATCH OVER stamped on it, so the contradiction is clear with sound off."
+   },
+   "storytelling": {
+    "points": 14,
+    "evidence": "Reversals at 10 s (stopped), 11.6 s (restarted), 18 s (he thinks they are winning), 20 s (they have gone), 26 s (threat), 28.6 s (policeman), 38 s (laughter), 42 s (statue). Marked down: the 623-games beat is brief."
+   },
+   "character_animation": {
+    "points": 22,
+    "evidence": "Walks, tackle, dive with ball contact at 40.7 s, peering and laughing; median slip 0.00, 90th percentile 0.08, nobody glides. Marked down: the policeman talks at 29.7-32 s without mouth movement seen in profile, and the laughing men share one hand pose."
+   },
+   "visual_quality": {
+    "points": 13,
+    "evidence": "Players dissolve into fog at 14.3-16.7 s and the helmet emerges from it at 27.6-28.4 s; bronze statue and dressing room are new sets. Marked down: plain walls in the dressing room and behind the statue, and blotchy fog on the officer's coat at 33.4 s."
+   },
+   "narration": {
+    "points": 8,
+    "evidence": "Same voice the owner approved on episode 1; he has not heard this cut. 99.3% of words recognised in the final mix, 7.8-25 dB above background; quietest margins at 12.8 s and 25.5 s."
+   },
+   "editing_pacing": {
+    "points": 9,
+    "evidence": "28 shots, 1.7 s average, longest 3.1 s; cuts land on story words; captions never overlap."
+   },
+   "accuracy_originality": {
+    "points": 10,
+    "evidence": "Five stored sources including two 27 December 1937 newspaper reports quoted by Snopes and Now I Know; the script gives both the policeman and the search-party versions; the famous misattributed photo is not used; original faces, kits, sound and music."
+   }
+  }
+ },
+ "verdict": {
+  "score": 90,
+  "publishable": true,
+  "reasons": []
+ }
+}
