@@ -18,3 +18,9 @@ Pitch: x from -52.5 to 52.5 (goals on the x ends), z from -34 to 34, metres. Kee
 - Let the story set the length, 35-60 s by default, never 180 s or more. Cut anything that repeats.
 - Put the real names and the match in the caption's first lines, so people searching can find it.
 - Every post carries the AI label.
+
+## Fog, light and sets
+- `world.fogKeys` or a shot's `fog`: `[[t, near, far], ...]` in metres. 2.5/24 is thick, 1.5/15 is a wall. The crowd hides itself when far is under 42.
+- `puffs`: `{at:[x,z], size:[x,z], n, o, speed, h}` drifting fog banks or steam. `light`: `{sky, sun, sunI, hemiI, fog}` overrides the episode's world for one shot.
+- `props`: `{box:[w,h,d] | cyl:[r,h], at:[x,y,z], color, ry, wall}`; build rooms beyond the stands (z = 150). Actors accept `y` to stand on something.
+- Headwear: `cap`, `flatcap`, `helmet`; `tash`; `metal` turns a character into a statue.

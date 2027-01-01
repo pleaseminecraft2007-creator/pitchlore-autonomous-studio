@@ -33,6 +33,19 @@ def skate(pr, fps):
             for p, q in zip(x["feet"], y["feet"]):
                 if p[1] < .082 * x["scale"] and q[1] < .082 * x["scale"]: slip.append(np.hypot(p[0]-q[0], p[2]-q[2]) / dt / x["v"])
     return {"planted_samples": len(slip), "median_slip_ratio": round(float(np.median(slip)), 3) if slip else None, "p90_slip_ratio": round(float(np.percentile(slip, 90)), 3) if slip else None, "max_knee_bend_deg": round(float(np.degrees(max(bend))), 1)}
+def gliding(pr, limit=.5, need=12):
+    """Characters who travel while their planted feet do not hold the ground (median over their own shot)."""
+    G = {}
+    for a, b in zip(pr, pr[1:]):
+        dt = b["st"] - a["st"]
+        if a["shot"] != b["shot"] or dt <= 1e-4: continue
+        B = {x["id"]: x for x in b["actors"]}
+        for x in a["actors"]:
+            y = B.get(x["id"])
+            if not y or x["v"] < .5: continue
+            for p, q in zip(x["feet"], y["feet"]):
+                if p[1] < .082 * x["scale"] and q[1] < .082 * x["scale"]: G.setdefault((a["shot"], x["id"]), []).append(np.hypot(p[0]-q[0], p[2]-q[2]) / dt / x["v"])
+    return [f"shot {k[0]} {k[1]}: {np.median(v):.2f}" for k, v in sorted(G.items()) if len(v) >= need and np.median(v) > limit]
 def lipsync(v, pr, voice, fps):
     """Measure the drawn mouth in real output pixels and correlate with voice energy."""
     import soundfile as sf
@@ -53,7 +66,7 @@ def inspect(b, video, story):
     if not (b/"probe.json").exists() or (b/"probe.json").stat().st_mtime < (b/"episode.json").stat().st_mtime: subprocess.check_call(["node", str(ROOT/"animation/render.mjs"), str(b/"episode.json"), "--scale", ".1", "--out", str(b), "--probe", str(b/"probe.json")])
     pr = json.load(open(b/"probe.json")); L = loud(video); G = []; dur = float(P["format"]["duration"]); g = lambda name, ok, obs: G.append({"gate": name, "pass": bool(ok), "observed": obs}); num, den = map(int, vs["avg_frame_rate"].split("/"))
     g("resolution", (vs["width"], vs["height"]) == (1080, 1920), f'{vs["width"]}x{vs["height"]}'); g("codec", vs["codec_name"] == "h264" and vs["pix_fmt"] == "yuv420p" and au and au["codec_name"] == "aac", f'{vs["codec_name"]}/{vs["pix_fmt"]}/{au and au["codec_name"]}'); g("frame_rate", num / den >= 30, num / den); g("duration", CFG["min_seconds"] <= dur <= CFG["max_seconds"], round(dur, 2)); g("no_missing_frames", abs(n - ep["duration"] * ep["fps"]) <= 1, f'{n} decoded, {round(ep["duration"]*ep["fps"])} expected'); g("file_size", int(P["format"]["size"]) < CFG["max_bytes"], f'{int(P["format"]["size"])/1e6:.1f} MB')
-    st = [s for s in per if s["longest_still_frames"] > CFG["max_still_frames"]]; g("no_frozen_shots", not st, st or f'lowest shot motion {min(s["mean_motion"] for s in per)}'); sk = skate(pr, ep["fps"]); g("planted_feet", sk["median_slip_ratio"] is None or sk["median_slip_ratio"] < CFG["max_median_slip"], sk)
+    st = [s for s in per if s["longest_still_frames"] > CFG["max_still_frames"]]; g("no_frozen_shots", not st, st or f'lowest shot motion {min(s["mean_motion"] for s in per)}'); sk = skate(pr, ep["fps"]); g("planted_feet", sk["median_slip_ratio"] is None or sk["median_slip_ratio"] < CFG["max_median_slip"], sk); gl = gliding(pr); g("nobody_glides", not gl, gl or "every moving character plants their feet")
     g("loudness", -16 <= L["lufs"] <= -12.5, L); g("no_clipping", L["true_peak"] <= -.5, L["true_peak"]); g("narration_intelligible", sp["asr_match"] >= CFG["min_asr_match"], sp["asr_match"])
     try: # intelligibility of the FINAL mix, music and crowd included
         sys.path.insert(0, str(ROOT)); from audio import tts; import soundfile as sf, difflib

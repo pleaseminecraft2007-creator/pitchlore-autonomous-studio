@@ -342,5 +342,252 @@
    "numColor": "#f6efe2",
    "long": true
   }
+ },
+ "cafc1": {
+  "skin": "#f0c3a0",
+  "hair": "crop",
+  "hairColor": "#3a2418",
+  "eye": "#4b6b3a",
+  "kit": {
+   "shirt": "#c8252c",
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "longSleeve": true,
+   "shorts": "#f4f1e8",
+   "socks": "#c8252c",
+   "sockTop": "#ffffff",
+   "boots": "#3a2a20"
+  }
+ },
+ "civ1": {
+  "skin": "#f0c3a0",
+  "hair": "crop",
+  "hairColor": "#3a2418",
+  "eye": "#4b6b3a",
+  "kit": {
+   "shirt": "#7a5638",
+   "yoke": "#7a5638",
+   "longSleeve": true,
+   "trim": "#f3ead6",
+   "collar": "#f3ead6",
+   "cuff": "#f3ead6",
+   "shorts": "#4a3a30",
+   "pants": "#4a3a30",
+   "boots": "#2a1d18",
+   "long": true
+  }
+ },
+ "cafc2": {
+  "skin": "#e9b08a",
+  "hair": "quiff",
+  "hairColor": "#c98a3c",
+  "eye": "#4a7fa8",
+  "bulk": 1.05,
+  "kit": {
+   "shirt": "#c8252c",
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "longSleeve": true,
+   "shorts": "#f4f1e8",
+   "socks": "#c8252c",
+   "sockTop": "#ffffff",
+   "boots": "#3a2a20"
+  }
+ },
+ "civ2": {
+  "skin": "#e9b08a",
+  "hair": "quiff",
+  "hairColor": "#c98a3c",
+  "eye": "#4a7fa8",
+  "bulk": 1.05,
+  "kit": {
+   "shirt": "#4d5a78",
+   "yoke": "#4d5a78",
+   "longSleeve": true,
+   "trim": "#f3ead6",
+   "collar": "#f3ead6",
+   "cuff": "#f3ead6",
+   "shorts": "#2f3546",
+   "pants": "#2f3546",
+   "boots": "#2a1d18",
+   "long": true
+  }
+ },
+ "cafc3": {
+  "skin": "#f2c7a5",
+  "hair": "flat",
+  "hairColor": "#231a1c",
+  "eye": "#5a3a22",
+  "height": 1.04,
+  "kit": {
+   "shirt": "#c8252c",
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "longSleeve": true,
+   "shorts": "#f4f1e8",
+   "socks": "#c8252c",
+   "sockTop": "#ffffff",
+   "boots": "#3a2a20"
+  }
+ },
+ "civ3": {
+  "skin": "#f2c7a5",
+  "hair": "flat",
+  "hairColor": "#231a1c",
+  "eye": "#5a3a22",
+  "height": 1.04,
+  "kit": {
+   "shirt": "#6b6f5a",
+   "yoke": "#6b6f5a",
+   "longSleeve": true,
+   "trim": "#f3ead6",
+   "collar": "#f3ead6",
+   "cuff": "#f3ead6",
+   "shorts": "#3d3f36",
+   "pants": "#3d3f36",
+   "boots": "#2a1d18",
+   "long": true
+  }
+ },
+ "cafc4": {
+  "skin": "#eab793",
+  "hair": "messy",
+  "hairColor": "#8a5a2c",
+  "eye": "#3a2418",
+  "height": 0.97,
+  "kit": {
+   "shirt": "#c8252c",
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "longSleeve": true,
+   "shorts": "#f4f1e8",
+   "socks": "#c8252c",
+   "sockTop": "#ffffff",
+   "boots": "#3a2a20"
+  }
+ },
+ "civ4": {
+  "skin": "#eab793",
+  "hair": "messy",
+  "hairColor": "#8a5a2c",
+  "eye": "#3a2418",
+  "height": 0.97,
+  "kit": {
+   "shirt": "#8a3f3a",
+   "yoke": "#8a3f3a",
+   "longSleeve": true,
+   "trim": "#f3ead6",
+   "collar": "#f3ead6",
+   "cuff": "#f3ead6",
+   "shorts": "#3a2d33",
+   "pants": "#3a2d33",
+   "boots": "#2a1d18",
+   "long": true
+  }
+ },
+ "che1": {
+  "skin": "#f2c7a5",
+  "hair": "crop",
+  "hairColor": "#1f1715",
+  "eye": "#3a2418",
+  "kit": {
+   "shirt": "#2f5fd0",
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "longSleeve": true,
+   "shorts": "#f4f1e8",
+   "socks": "#23252f",
+   "sockTop": "#2f5fd0",
+   "boots": "#3a2a20"
+  }
+ },
+ "che2": {
+  "skin": "#e2a67f",
+  "hair": "flat",
+  "hairColor": "#6b3d1e",
+  "eye": "#4b6b3a",
+  "bulk": 1.06,
+  "kit": {
+   "shirt": "#2f5fd0",
+   "trim": "#ffffff",
+   "collar": "#ffffff",
+   "longSleeve": true,
+   "shorts": "#f4f1e8",
+   "socks": "#23252f",
+   "sockTop": "#2f5fd0",
+   "boots": "#3a2a20"
+  }
+ },
+ "sam": {
+  "skin": "#f0bd98",
+  "hair": "crop",
+  "hairColor": "#4a2c1a",
+  "eye": "#3f7d6a",
+  "height": 1.07,
+  "bulk": 1.06,
+  "flatcap": "#8a6f4e",
+  "kit": {
+   "shirt": "#2f9a5e",
+   "yoke": "#2f9a5e",
+   "sleeve": "#2f9a5e",
+   "longSleeve": true,
+   "trim": "#1d6b40",
+   "collar": "#1d6b40",
+   "cuff": "#1d6b40",
+   "shorts": "#f4f1e8",
+   "socks": "#c8252c",
+   "sockTop": "#ffffff",
+   "boots": "#3a2a20",
+   "gloves": "#b98a54",
+   "gloveTrim": "#6b4a2c"
+  }
+ },
+ "statue": {
+  "skin": "#9a6a3c",
+  "hair": "crop",
+  "hairColor": "#7d5330",
+  "browColor": "#5c3b20",
+  "eye": "#7d5330",
+  "flatcap": "#86592f",
+  "height": 1.07,
+  "bulk": 1.06,
+  "metal": "#9a6a3c",
+  "kit": {
+   "shirt": "#9a6a3c",
+   "yoke": "#9a6a3c",
+   "sleeve": "#9a6a3c",
+   "longSleeve": true,
+   "trim": "#7d5330",
+   "collar": "#7d5330",
+   "cuff": "#7d5330",
+   "shorts": "#a5743f",
+   "socks": "#9a6a3c",
+   "sockTop": "#7d5330",
+   "boots": "#6e4828",
+   "gloves": "#a5743f",
+   "gloveTrim": "#7d5330"
+  }
+ },
+ "bobby": {
+  "skin": "#eab793",
+  "hair": "crop",
+  "hairColor": "#4a3a30",
+  "eye": "#4a7fa8",
+  "tash": "#4a3a30",
+  "bulk": 1.12,
+  "height": 1.08,
+  "helmet": "#1b2242",
+  "kit": {
+   "coat": true,
+   "shirt": "#1b2242",
+   "yoke": "#1b2242",
+   "longSleeve": true,
+   "trim": "#cfd6e2",
+   "collar": "#1b2242",
+   "cuff": "#cfd6e2",
+   "shorts": "#171b30",
+   "pants": "#171b30",
+   "boots": "#14121c"
+  }
  }
 }
