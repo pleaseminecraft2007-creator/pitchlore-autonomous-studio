@@ -11,3 +11,10 @@ One JSON file = script + shots. `glass_1999.json` is the reference. Times inside
 - Extras: `time` (slow motion), `hits` (net), `fx`, `shakes`, `flash`, `lines`, `labels`, `stamp`, `hud`, `crowd` 0-1, `palette` home/red/empty, `sfx`, `steps`.
 
 Pitch: x from -52.5 to 52.5 (goals on the x ends), z from -34 to 34, metres. Keep labels at y <= .2 and faces clear of y .66-.74 (captions).
+
+## Retention rules (evidence in data/research_retention.md)
+- Two or more emotional reversals: hope, then loss, then hope.
+- The last line should make someone send it to a friend: a debate, a dare, a fact they will want to repeat.
+- Let the story set the length, 35-60 s by default, never 180 s or more. Cut anything that repeats.
+- Put the real names and the match in the caption's first lines, so people searching can find it.
+- Every post carries the AI label.
